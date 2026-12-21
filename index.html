@@ -1683,7 +1683,7 @@
       if (e.target.id === 'quoteModal') closeQuoteModal();
     }
 
-    document.addEve ntListener('keydown', function (e) {
+    document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') closeQuoteModal();
     });
 
@@ -1734,7 +1734,7 @@
       if (FB_PAGE_URL) {
         setTimeout(function () {
           window.open(FB_PAGE_URL, '_blank', 'noopener');
-          0);
+        }, 450);
       }
     }
   </script>
