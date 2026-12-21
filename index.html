@@ -354,6 +354,26 @@
       display: grid;
       grid-template-columns: 1.18fr 0.82fr;
       align-items: stretch;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .service-module:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 30px rgba(20, 20, 19, 0.06);
+      border-color: #c8c2b7;
+    }
+
+    /* Alternating Zig-Zag Editorial Layout on Desktop */
+    @media (min-width: 981px) {
+      .service-module:nth-child(even) {
+        grid-template-columns: 0.82fr 1.18fr;
+      }
+
+      .service-module:nth-child(even) .srv-media {
+        order: -1;
+        border-left: none;
+        border-right: 1px solid var(--border);
+      }
     }
 
     .srv-content {
@@ -442,6 +462,11 @@
       height: 100%;
       object-fit: cover;
       object-position: center 48%;
+      transition: transform 0.45s ease;
+    }
+
+    .service-module:hover .srv-media img {
+      transform: scale(1.03);
     }
 
     /* Field Execution & Craftsmanship Gallery (1 Feature Staging Card + 4 Vertical Technician Action Cards) */
@@ -1057,7 +1082,9 @@
           <div class="eyebrow">DTI &amp; BIR Registered &nbsp;&middot;&nbsp; Camarines Norte</div>
           <h1>CCTV, Wi-Fi, Computers &amp; Creative Services.</h1>
           <p class="hero-lead">
-            <strong>ASV Solutions</strong> (A.E. CCTV and Computer Installation Services) helps homes, stores, and schools with neat CCTV installs, reliable internet, computer setup, video &amp; logo design, and CAD floor plans.
+            <strong>ASV Solutions</strong> (A.E. CCTV and Computer Installation Services) helps homes, stores, and
+            schools with neat CCTV installs, reliable internet, computer setup, video &amp; logo design, and CAD floor
+            plans.
           </p>
           <div class="hero-actions">
             <button type="button" class="btn-primary"
@@ -1134,7 +1161,34 @@
           </div>
         </article>
 
-        <!-- Service 02 + Photo 04-campus-fiber-pvc-node.jpg -->
+        <!-- Service 02 + Photo 12-pc-build-interior.jpg -->
+        <article class="service-module">
+          <div class="srv-content">
+            <div>
+              <div class="srv-label">PC Building</div>
+              <h3>Custom PC Building &amp; Upgrades</h3>
+              <p>Need a fast computer for work, school, editing, or gaming? We help you pick the right parts for your
+                budget, assemble everything neatly, and install the OS and drivers so it's ready to use.</p>
+              <ul class="srv-specs">
+                <li>Work, School, Editing &amp; Gaming PC Builds</li>
+                <li>Part Selection Based on Your Budget</li>
+                <li>Clean Assembly, Cable Management &amp; Testing</li>
+                <li>RAM / SSD Upgrades &amp; Troubleshooting</li>
+              </ul>
+            </div>
+            <div class="srv-footer">
+              <span class="srv-note">Fresh Builds, Upgrades &amp; Ready-to-Use Setup</span>
+              <button type="button" class="btn-outline"
+                onclick="openQuoteModal('Custom PC Building & Upgrades')">Request PC Build Quote &rarr;</button>
+            </div>
+          </div>
+          <div class="srv-media">
+            <img src="images/work/12-pc-build-interior.jpg" alt="Technician assembling a custom desktop PC on workbench"
+              loading="lazy" style="object-position: center 78%;">
+          </div>
+        </article>
+
+        <!-- Service 03 + Photo 04-campus-fiber-pvc-node.jpg -->
         <article class="service-module">
           <div class="srv-content">
             <div>
@@ -1304,7 +1358,8 @@
           <div class="craft-body">
             <div class="step-tag">Clean Wiring</div>
             <h3>Cable Setup &amp; Testing</h3>
-            <p>Every internet cable is properly fitted, tested for strong connection, and neatly tucked into wall covers.</p>
+            <p>Every internet cable is properly fitted, tested for strong connection, and neatly tucked into wall
+              covers.</p>
           </div>
         </article>
 
@@ -1559,6 +1614,7 @@
           <option value="IT Systems, Backup Power & POS">IT Systems, Backup Power &amp; POS</option>
           <option value="Video Editing, Logo & Graphic Design">Video Editing, Logo &amp; Graphic Design</option>
           <option value="CAD Drafting & Technical Layouts">CAD Drafting &amp; Technical Layouts</option>
+          <option value="Custom PC Building & Upgrades">Custom PC Building &amp; Upgrades</option>
           <option value="Site Inspection & Project Quotation">On-Site Inspection &amp; Multi-System Quotation</option>
           <option value="Sinop POS Store Deployment">Sinop: Hardware &amp; Retail POS</option>
           <option value="Optical Watcher ISP Telemetry">Optical Watcher: Fiber NOC &amp; Dispatch</option>
@@ -1598,7 +1654,7 @@
   </div>
 
   <script>
-    const FB_PAGE_URL = "https://www.facebook.com/profile.php?id=61598066542193";
+    const FB_PAGE_URL = "https://www.facebook.com/asvsolutions/";
     const DIRECT_PHONE = "+639762980491";
     const DIRECT_EMAIL = "mr.arvin03@gmail.com";
 
