@@ -1,2197 +1,1687 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>ASV Solutions | A.E. CCTV & Computer Installation Services</title>
-  <meta name="description" content="Official Corporate Portal of A.E. CCTV & Computer Installation Services (ASV Solutions). Providing Smart Security, IT Infrastructure, and Next-Gen Engineering Software.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASV Solutions | A.E. CCTV &amp; Computer Installation Services</title>
+  <meta name="description"
+    content="A.E. CCTV and Computer Installation Services (ASV Solutions) — DTI & BIR registered provider of commercial CCTV surveillance, campus optical fiber & multi-WAN networking, managed outdoor Wi-Fi infrastructure, and engineering software in Camarines Norte.">
   <link rel="icon" type="image/svg+xml" href="asvs_logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <style>
     :root {
-      --bg-dark: #0a0c10;
-      --card-bg: #141822;
-      --card-border: #232b3d;
-      --primary-cyan: #00e5ff;
-      --primary-amber: #ffb300;
-      --text-main: #f0f4f8;
-      --text-muted: #94a3b8;
-      --accent-grad: linear-gradient(135deg, #00e5ff 0%, #3b82f6 50%, #ffb300 100%);
+      --bg: #f5f3ee;
+      --surface: #ffffff;
+      --surface-subtle: #ebe7de;
+      --ink: #141413;
+      --ink-secondary: #4c4943;
+      --ink-muted: #757169;
+      --border: #dcd8cf;
+      --border-strong: #141413;
+      --accent: #b87308;
+      --accent-bright: #d9820b;
+      --accent-bg: #fdf4e4;
+      --dark-panel: #161513;
+      --max-w: 1180px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      background-color: var(--bg-dark);
-      color: var(--text-main);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    /* Header Nav */
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1.25rem 2.5rem;
-      border-bottom: 1px solid var(--card-border);
-      background: rgba(10, 12, 16, 0.95);
-      backdrop-filter: blur(12px);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .logo-area { display: flex; align-items: center; gap: 0.75rem; }
-    .brand-logo-img {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      object-fit: contain;
-    }
-    .brand-title { font-size: 1.25rem; font-weight: 800; letter-spacing: 0.5px; }
-    .nav-links a {
-      color: var(--text-muted);
-      text-decoration: none;
-      margin-left: 1.75rem;
-      font-size: 0.95rem;
-      transition: color 0.2s;
-    }
-    .nav-links a:hover { color: var(--primary-cyan); }
-    .btn-contact {
-      background: var(--primary-cyan);
-      color: #000 !important;
-      font-weight: 700;
-      padding: 0.5rem 1.2rem;
-      border-radius: 6px;
-      text-decoration: none;
-      margin-left: 1.5rem;
-      transition: transform 0.2s, opacity 0.2s;
-    }
-    .btn-contact:hover { opacity: 0.9; transform: translateY(-1px); }
-
-    /* Hero Section */
-    .hero {
-      text-align: center;
-      padding: 5rem 1.5rem 3.5rem;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .dti-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: rgba(255, 179, 0, 0.12);
-      border: 1px solid rgba(255, 179, 0, 0.35);
-      color: var(--primary-amber);
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 0.4rem 1rem;
-      border-radius: 20px;
-      margin-bottom: 1.5rem;
-    }
-    .hero h1 {
-      font-size: 2.8rem;
-      line-height: 1.2;
-      font-weight: 900;
-      margin-bottom: 1.25rem;
-      background: linear-gradient(180deg, #ffffff 30%, #94a3b8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .hero p {
-      font-size: 1.15rem;
-      color: var(--text-muted);
-      margin-bottom: 2rem;
-      max-width: 750px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    /* Core Divisions Grid */
-    .section-title {
-      text-align: center;
-      font-size: 1.8rem;
-      font-weight: 800;
-      margin-bottom: 2.5rem;
-    }
-    .divisions-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 1.75rem;
-      max-width: 1150px;
-      margin: 0 auto 5rem;
-      padding: 0 1.5rem;
-    }
-    .division-card {
-      background: var(--card-bg);
-      border: 1px solid var(--card-border);
-      border-radius: 14px;
-      padding: 2rem;
-      transition: transform 0.25s, border-color 0.25s;
-    }
-    .division-card:hover {
-      transform: translateY(-4px);
-      border-color: rgba(0, 229, 255, 0.4);
-    }
-    .division-card .icon {
-      font-size: 2.2rem;
-      margin-bottom: 1rem;
-    }
-    .division-card h3 {
-      font-size: 1.35rem;
-      margin-bottom: 0.75rem;
-      color: #fff;
-    }
-    .division-card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      line-height: 1.55;
-    }
-
-    /* Flagship Showcase: BANAAG */
-    .banaag-showcase {
-      background: radial-gradient(circle at center, #18130e 0%, #0a0c10 70%);
-      border-top: 1px solid #2e2119;
-      border-bottom: 1px solid #2e2119;
-      padding: 5rem 1.5rem;
-    }
-    .plusfocus-showcase {
-      background: radial-gradient(circle at center, #0f1c2e 0%, #0a0c10 70%);
-      border-bottom: 1px solid #1a2a44;
-      padding: 5rem 1.5rem;
-    }
-    .sinag-showcase {
-      background: radial-gradient(circle at center, #1f1609 0%, #0a0c10 70%);
-      border-bottom: 1px solid #3d2a10;
-      padding: 5rem 1.5rem;
-    }
-    .showcase-text .tag.amber-solar-tag {
-      background: rgba(255, 179, 0, 0.15);
-      border: 1px solid #f59e0b;
-      color: #f59e0b;
-    }
-    .badge-pilot-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(245, 158, 11, 0.15);
-      border: 1px solid rgba(245, 158, 11, 0.5);
-      color: #f59e0b;
-      font-size: 0.8rem;
-      font-weight: 800;
-      padding: 0.45rem 1rem;
-      border-radius: 20px;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-      margin-bottom: 1.25rem;
-    }
-    .badge-pilot-status .pulse-dot {
-      width: 8px;
-      height: 8px;
-      background: #f59e0b;
-      border-radius: 50%;
-      box-shadow: 0 0 10px #f59e0b;
-      animation: pulse 1.8s infinite;
-    }
-    @keyframes pulse {
-      0% { transform: scale(0.95); opacity: 0.6; }
-      50% { transform: scale(1.3); opacity: 1; }
-      100% { transform: scale(0.95); opacity: 0.6; }
-    }
-    .btn-cta-pilot {
-      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-      color: #000 !important;
-      font-weight: 800;
-      padding: 0.95rem 1.8rem;
-      border-radius: 10px;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      font-size: 1rem;
-      box-shadow: 0 0 25px rgba(245, 158, 11, 0.45);
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .btn-cta-pilot:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 35px rgba(245, 158, 11, 0.65);
-    }
-    .value-highlight-box {
-      background: rgba(255, 179, 0, 0.05);
-      border-left: 3px solid #f59e0b;
-      padding: 1rem 1.25rem;
-      border-radius: 0 10px 10px 0;
-      margin-bottom: 1.75rem;
-    }
-    .value-highlight-box p {
+    * {
+      box-sizing: border-box;
       margin: 0;
-      font-size: 0.95rem;
-      color: #e2e8f0;
-      line-height: 1.5;
-    }
-    .showcase-img.sinag-frame img {
-      box-shadow: 0 20px 40px rgba(0,0,0,0.85), 0 0 50px rgba(245, 158, 11, 0.25);
-      border: 2px solid #3d2a10;
-    }
-    .showcase-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 3.5rem;
-      flex-wrap: wrap;
-    }
-    .showcase-container.reverse-row {
-      flex-direction: row-reverse;
-    }
-    .showcase-text { flex: 1; min-width: 320px; }
-    .showcase-text .tag {
-      background: rgba(255, 179, 0, 0.15);
-      border: 1px solid var(--primary-amber);
-      color: var(--primary-amber);
-      font-size: 0.8rem;
-      font-weight: 700;
-      padding: 0.35rem 0.8rem;
-      border-radius: 6px;
-      display: inline-block;
-      margin-bottom: 1rem;
-      letter-spacing: 0.5px;
-    }
-    .showcase-text .tag.cyan-tag {
-      background: rgba(0, 229, 255, 0.15);
-      border: 1px solid var(--primary-cyan);
-      color: var(--primary-cyan);
-    }
-    .showcase-text h2 {
-      font-size: 2.3rem;
-      font-weight: 900;
-      line-height: 1.25;
-      margin-bottom: 1rem;
-      color: #fff;
-    }
-    .showcase-text p {
-      color: var(--text-muted);
-      font-size: 1rem;
-      margin-bottom: 1.75rem;
-      line-height: 1.6;
-    }
-    .feature-list {
-      list-style: none;
-      margin-bottom: 2rem;
       padding: 0;
     }
-    .feature-list li {
-      margin-bottom: 0.85rem;
-      display: flex;
-      align-items: flex-start;
-      gap: 0.75rem;
-      color: #cbd5e1;
-      font-size: 0.95rem;
-      line-height: 1.5;
+
+    html {
+      scroll-behavior: smooth;
     }
-    .feature-icon {
-      color: #f59e0b;
-      font-weight: 900;
-      font-size: 1.1rem;
-      line-height: 1.4;
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      font-variant-numeric: tabular-nums;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Corporate Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(245, 243, 238, 0.93);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 15px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
       flex-shrink: 0;
     }
-    .feature-icon.cyan-icon {
-      color: #00e5ff;
-    }
 
-    .banaag-cta-group {
-      display: flex;
-      gap: 14px;
-      align-items: center;
-      flex-wrap: wrap;
-      margin-top: 2rem;
-    }
-    .btn-download-banaag {
-      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-      color: #000 !important;
-      font-weight: 800;
-      padding: 0.95rem 1.8rem;
-      border-radius: 10px;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      font-size: 1rem;
-      box-shadow: 0 0 25px rgba(245, 158, 11, 0.45);
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .btn-download-banaag:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 35px rgba(245, 158, 11, 0.65);
-    }
-    .btn-download-plusfocus {
-      background: linear-gradient(135deg, #00e5ff 0%, #0091ea 100%);
-      color: #000 !important;
-      font-weight: 800;
-      padding: 0.95rem 1.8rem;
-      border-radius: 10px;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      font-size: 1rem;
-      box-shadow: 0 0 25px rgba(0, 229, 255, 0.45);
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .btn-download-plusfocus:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 35px rgba(0, 229, 255, 0.65);
-    }
-    .btn-specs-banaag {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      color: #fff !important;
-      font-weight: 600;
-      padding: 0.95rem 1.6rem;
-      border-radius: 10px;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1rem;
-      transition: background 0.2s;
-    }
-    .btn-specs-banaag:hover {
-      background: rgba(255, 255, 255, 0.16);
-    }
-
-    .showcase-img {
-      flex: 1;
-      min-width: 280px;
-      display: flex;
-      justify-content: center;
-    }
-    .showcase-img img {
-      max-width: 320px;
-      width: 100%;
-      border-radius: 24px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.8), 0 0 50px rgba(255, 179, 0, 0.15);
-      border: 2px solid #2e2119;
-    }
-    .showcase-img.plusfocus-frame img {
-      box-shadow: 0 20px 40px rgba(0,0,0,0.8), 0 0 50px rgba(0, 229, 255, 0.18);
-      border: 2px solid #1a2a44;
-    }
-
-    /* Verification Section */
-    .verification-section {
-      max-width: 900px;
-      margin: 5rem auto;
-      padding: 2.5rem;
-      background: #11141c;
-      border: 1px solid var(--card-border);
-      border-radius: 16px;
-    }
-    .verification-section h3 {
-      font-size: 1.5rem;
-      margin-bottom: 0.5rem;
-      color: #fff;
-    }
-    .verification-details {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.25rem;
-      margin-top: 1.75rem;
-    }
-    .v-item {
-      background: var(--card-bg);
-      padding: 1rem;
-      border-radius: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.05);
-    }
-    .v-item span {
+    .brand-names strong {
       display: block;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-bottom: 0.25rem;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    .v-item strong { color: #fff; font-size: 0.95rem; }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--card-border);
-      padding: 2.5rem 1.5rem;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.9rem;
-    }
-    footer a { color: var(--primary-cyan); text-decoration: none; margin: 0 10px; }
-
-    /* Clean Mobile Responsive Overhauls */
-    @media (max-width: 768px) {
-      header {
-        padding: 0.85rem 1.25rem;
-        flex-direction: column;
-        gap: 0.75rem;
-      }
-      .nav-links {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 0.75rem;
-      }
-      .nav-links a {
-        margin-left: 0;
-        font-size: 0.85rem;
-      }
-      .btn-contact {
-        margin-left: 0;
-        padding: 0.4rem 0.9rem;
-      }
-      .hero {
-        padding: 2.5rem 1rem 2rem;
-      }
-      .hero h1 {
-        font-size: 1.85rem;
-      }
-      .banaag-showcase {
-        padding: 3rem 1.25rem;
-      }
-      .showcase-container {
-        flex-direction: column;
-        gap: 2.25rem;
-      }
-      .showcase-text {
-        min-width: 100%;
-        text-align: left;
-      }
-      .showcase-text h2 {
-        font-size: 1.7rem;
-      }
-      .showcase-text p {
-        font-size: 0.95rem;
-      }
-      .feature-list li {
-        font-size: 0.9rem;
-        margin-bottom: 0.75rem;
-      }
-      .showcase-img {
-        width: 100%;
-      }
-      .showcase-img img {
-        max-width: 250px;
-        margin: 0 auto;
-      }
-      .banaag-cta-group {
-        flex-direction: column;
-        width: 100%;
-        gap: 12px;
-      }
-      .btn-download-banaag, .btn-download-plusfocus, .btn-download-cashflow, .btn-specs-banaag {
-        width: 100%;
-        text-align: center;
-        box-sizing: border-box;
-        padding: 0.9rem 1rem;
-      }
-      .verification-section {
-        margin: 3rem 1rem;
-        padding: 1.5rem 1rem;
-      }
-      .verification-details {
-        grid-template-columns: 1fr;
-      }
-    }
-  
-    .cashflow-showcase {
-      background: radial-gradient(circle at center, #0a1f18 0%, #0a0c10 70%);
-      border-bottom: 1px solid #103828;
-      padding: 5rem 1.5rem;
-    }
-    .showcase-text .tag.emerald-tag {
-      background: rgba(16, 185, 129, 0.15);
-      border: 1px solid #10b981;
-      color: #10b981;
-    }
-    .feature-icon.emerald-icon {
-      color: #10b981;
-      border-color: rgba(16, 185, 129, 0.4);
-      background: rgba(16, 185, 129, 0.1);
-    }
-    .btn-download-cashflow {
-      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-      color: #000 !important;
+      font-size: 1.04rem;
       font-weight: 800;
-      padding: 0.85rem 1.6rem;
-      border-radius: 8px;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .brand-names span {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .main-nav a.nav-item {
       text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.95rem;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .btn-download-cashflow:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 25px rgba(16, 185, 129, 0.4);
-    }
-    .showcase-img.cashflow-frame img {
-      box-shadow: 0 20px 40px rgba(0,0,0,0.8), 0 0 50px rgba(16, 185, 129, 0.2);
-      border: 2px solid #103828;
+      font-size: 0.89rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: color 0.15s ease;
     }
 
-  
-    /* Phone Mockup & Auto-Cycling Carousel for cash · flow · save */
-    .phone-mockup-wrapper {
-      position: relative;
-      width: 320px;
-      height: 640px;
-      background: #090e0c;
-      border-radius: 44px;
-      border: 4px solid #1a2e24;
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9), 0 0 50px rgba(16, 185, 129, 0.22);
-      overflow: hidden;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
+    .main-nav a.nav-item:hover {
+      color: var(--ink);
     }
-    .phone-notch {
-      width: 120px;
-      height: 24px;
-      background: #050a08;
-      position: absolute;
-      top: 0;
-      left: 50%;
-      transform: translateX(-50%);
-      border-bottom-left-radius: 14px;
-      border-bottom-right-radius: 14px;
-      z-index: 10;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-    .notch-camera {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #111e17;
-      border: 1px solid #1f3a2c;
-    }
-    .notch-speaker {
-      width: 36px;
-      height: 4px;
-      border-radius: 3px;
-      background: #13241b;
-    }
-    .phone-screen-container {
-      width: 100%;
-      height: 100%;
-      position: relative;
-      overflow: hidden;
-      background: #0a0f0d;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    }
-    .carousel-slide {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      opacity: 0;
-      visibility: hidden;
-      transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
-      transform: scale(0.97);
-      display: flex;
-      flex-direction: column;
-      box-sizing: border-box;
-      padding: 34px 18px 24px;
-      pointer-events: none;
-    }
-    .carousel-slide.active {
-      opacity: 1;
-      visibility: visible;
-      transform: scale(1);
-      pointer-events: auto;
-    }
-    .slide-badge {
+
+    .btn-primary {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.72rem;
-      font-weight: 700;
-      color: #10b981;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      margin-bottom: 12px;
-      background: rgba(16, 185, 129, 0.12);
-      padding: 4px 10px;
-      border-radius: 20px;
-      align-self: flex-start;
-      border: 1px solid rgba(16, 185, 129, 0.25);
-    }
-    .screen-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-    }
-    .screen-title {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: #f0fdf4;
-    }
-    .screen-balance-pill {
-      background: rgba(16, 185, 129, 0.15);
-      border: 1px solid #10b981;
-      color: #34d399;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 12px;
-    }
-    
-    /* Screen 1: Numpad Quick Entry */
-    .amount-display {
-      background: #0f1814;
-      border: 1px solid #1a3325;
-      border-radius: 16px;
-      padding: 12px 14px;
-      text-align: center;
-      margin-bottom: 12px;
-    }
-    .amount-label {
-      font-size: 0.7rem;
-      color: #6ee7b7;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    .amount-val {
-      font-size: 1.85rem;
-      font-weight: 900;
-      color: #ffffff;
-      margin: 2px 0;
-    }
-    .preset-chips {
-      display: flex;
-      gap: 6px;
       justify-content: center;
-      margin-bottom: 12px;
-    }
-    .chip {
-      background: #14241c;
-      border: 1px solid #1e3a2b;
-      color: #a7f3d0;
-      font-size: 0.75rem;
+      gap: 8px;
+      background: var(--ink);
+      color: #faf9f6;
+      border: 1.5px solid var(--ink);
+      padding: 10px 18px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.88rem;
       font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 10px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease;
     }
-    .chip.active {
-      background: #10b981;
-      color: #000;
-      border-color: #10b981;
+
+    .btn-primary:hover {
+      background: #292825;
+      transform: translateY(-1px);
     }
-    .numpad-grid {
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid #bfb9ae;
+      padding: 10px 18px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--ink);
+      background: rgba(20, 20, 19, 0.04);
+    }
+
+    /* Editorial Hero with Showroom & Consultation Anchor */
+    .hero {
+      padding: 56px 0 60px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 2px;
+      background: var(--accent-bright);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 3.7vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.11;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .hero-lead {
+      font-size: 1.03rem;
+      color: var(--ink-secondary);
+      line-height: 1.66;
+      margin-bottom: 28px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .hero-actions .btn-primary,
+    .hero-actions .btn-outline {
+      padding: 13px 22px;
+      font-size: 0.92rem;
+    }
+
+    .hero-facts {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-bottom: 12px;
+      gap: 18px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
     }
-    .num-btn {
-      background: #111d17;
-      border: 1px solid #1b3326;
+
+    .fact-item strong {
+      display: block;
+      font-size: 0.89rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+
+    .fact-item span {
+      display: block;
+      font-size: 0.79rem;
+      color: var(--ink-muted);
+      line-height: 1.38;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 12px;
-      color: #f0fdf4;
-      font-size: 1.15rem;
-      font-weight: 700;
-      padding: 9px 0;
-      text-align: center;
-    }
-    .btn-save-instant {
-      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-      color: #000;
-      font-weight: 800;
-      font-size: 0.92rem;
-      padding: 11px;
-      border-radius: 14px;
-      text-align: center;
-      box-shadow: 0 4px 16px rgba(16, 185, 129, 0.4);
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(20, 20, 19, 0.06);
     }
 
-    /* Screen 2: Due Schedules & Sets */
-    .schedule-set-card {
-      background: #0f1814;
-      border: 1px solid #1b3326;
-      border-radius: 14px;
-      padding: 10px 12px;
-      margin-bottom: 10px;
+    .hero-photo-wrap {
+      width: 100%;
+      aspect-ratio: 1100 / 1180;
+      overflow: hidden;
+      background: #1c1b18;
     }
-    .set-header {
+
+    .hero-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .hero-caption {
+      padding: 14px 18px;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 6px;
+      gap: 12px;
       font-size: 0.8rem;
-      font-weight: 800;
-      color: #34d399;
     }
-    .due-item {
+
+    .hero-caption strong {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .hero-caption span {
+      color: var(--ink-muted);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Standard Section Wrapper */
+    section.block {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      padding-bottom: 22px;
+      border-bottom: 2px solid var(--border-strong);
+      margin-bottom: 36px;
       display: flex;
       justify-content: space-between;
-      align-items: center;
-      padding: 7px 0;
-      border-bottom: 1px solid #14241c;
-    }
-    .due-item:last-child { border-bottom: none; }
-    .due-title { font-size: 0.82rem; font-weight: 700; color: #f0fdf4; }
-    .due-meta { font-size: 0.68rem; color: #6ee7b7; }
-    .due-amt { font-size: 0.85rem; font-weight: 800; color: #f87171; text-align: right; }
-    .due-status-chip {
-      background: rgba(239, 68, 68, 0.15);
-      border: 1px solid rgba(239, 68, 68, 0.3);
-      color: #f87171;
-      font-size: 0.62rem;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 6px;
-      display: inline-block;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
     }
 
-    /* Screen 3: Multi-Account Wallets */
-    .account-card-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9px;
-      margin-bottom: 14px;
+    .section-head h2 {
+      font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      color: var(--ink);
     }
-    .acc-tile {
-      background: #0f1814;
-      border: 1px solid #1b3326;
-      border-radius: 14px;
-      padding: 12px;
-    }
-    .acc-tile.primary {
-      border-color: #10b981;
-      background: linear-gradient(145deg, #12241b 0%, #0c1611 100%);
-    }
-    .acc-type { font-size: 0.68rem; font-weight: 700; color: #6ee7b7; text-transform: uppercase; }
-    .acc-bal { font-size: 1.1rem; font-weight: 900; color: #ffffff; margin-top: 4px; }
-    .acc-tag { font-size: 0.62rem; color: #34d399; margin-top: 2px; }
 
-    /* Screen 4: Transaction Ledger History */
-    .history-list {
+    .section-head p {
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      max-width: 480px;
+      line-height: 1.56;
+    }
+
+    /* 01-03 Core Engineering Services (Split Content + Dedicated Real Field Photo) */
+    .service-modules {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 28px;
     }
-    .tx-row {
+
+    .service-module {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      align-items: stretch;
+    }
+
+    .srv-content {
+      padding: 34px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .srv-label {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .srv-content h3 {
+      font-size: 1.38rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-bottom: 10px;
+      line-height: 1.22;
+    }
+
+    .srv-content p {
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+      line-height: 1.62;
+      margin-bottom: 18px;
+    }
+
+    .srv-specs {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px 18px;
+    }
+
+    .srv-specs li {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      line-height: 1.38;
+    }
+
+    .srv-specs li::before {
+      content: "—";
+      color: var(--accent);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .srv-footer {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      background: #0f1814;
-      border: 1px solid #162a1f;
-      border-radius: 12px;
-      padding: 9px 12px;
+      gap: 16px;
+      flex-wrap: wrap;
     }
-    .tx-left { display: flex; align-items: center; gap: 9px; }
-    .tx-icon {
-      width: 28px;
-      height: 28px;
-      border-radius: 8px;
+
+    .srv-note {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .srv-media {
+      border-left: 1px solid var(--border);
+      background: #1c1b18;
+      position: relative;
+      height: 380px;
+      overflow: hidden;
+    }
+
+    .srv-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+    }
+
+    /* Field Execution & Craftsmanship Gallery (1 Feature Staging Card + 4 Vertical Technician Action Cards) */
+    .staging-feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      margin-bottom: 24px;
+    }
+
+    .staging-photo {
+      background: #1c1b18;
+      border-right: 1px solid var(--border);
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+    }
+
+    .staging-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .staging-info {
+      padding: 34px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .staging-info .meta {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .staging-info h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.24;
+    }
+
+    .staging-info p {
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+      line-height: 1.62;
+      margin-bottom: 20px;
+    }
+
+    .staging-checklist {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .staging-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 5px;
+    }
+
+    .craft-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .craft-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .craft-img {
+      width: 100%;
+      aspect-ratio: 960 / 1420;
+      overflow: hidden;
+      background: #1c1b18;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .craft-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .craft-card:hover .craft-img img {
+      transform: scale(1.025);
+    }
+
+    .craft-body {
+      padding: 16px 18px 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .craft-body .step-tag {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 5px;
+    }
+
+    .craft-body h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      margin-bottom: 6px;
+      line-height: 1.28;
+    }
+
+    .craft-body p {
+      font-size: 0.83rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    /* Software & Engineering Suite (2x3 Clean Directory Grid) */
+    .software-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .app-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .app-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 11px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      background: var(--dark-panel);
+    }
+
+    .app-icon-svg {
+      width: 48px;
+      height: 48px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--surface-subtle);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 0.85rem;
+      flex-shrink: 0;
     }
-    .tx-icon.in { background: rgba(16, 185, 129, 0.2); color: #34d399; }
-    .tx-icon.out { background: rgba(239, 68, 68, 0.2); color: #f87171; }
-    .tx-desc { font-size: 0.8rem; font-weight: 700; color: #f0fdf4; }
-    .tx-sub { font-size: 0.65rem; color: #6ee7b7; }
-    .tx-right { text-align: right; }
-    .tx-val { font-size: 0.85rem; font-weight: 800; }
-    .tx-val.in { color: #34d399; }
-    .tx-val.out { color: #f87171; }
-    .tx-acc { font-size: 0.65rem; color: #6ee7b7; }
 
-    /* Carousel Dot Navigation */
-    .carousel-indicators {
+    .app-tag {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-secondary);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px 9px;
+      border-radius: 4px;
+      text-align: right;
+    }
+
+    .app-card h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 7px;
+    }
+
+    .app-card p {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      line-height: 1.56;
+    }
+
+    .app-links {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
       display: flex;
-      justify-content: center;
-      gap: 8px;
-      margin-top: 16px;
-    }
-    .carousel-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.2);
-      border: 1px solid rgba(16, 185, 129, 0.3);
-      cursor: pointer;
-      transition: all 0.3s ease;
-    }
-    .carousel-dot.active {
-      background: #10b981;
-      width: 26px;
-      border-radius: 10px;
-      box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
     }
 
+    .app-link-primary {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--ink);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-family: inherit;
+      padding: 0;
+    }
+
+    .app-link-primary:hover {
+      color: var(--accent);
+    }
+
+    .app-link-secondary {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .app-link-secondary:hover {
+      color: var(--ink);
+    }
+
+    /* Callout Consultation Strip */
+    .consult-banner {
+      margin-top: 44px;
+      background: var(--dark-panel);
+      color: #faf9f6;
+      border-radius: 12px;
+      padding: 34px 38px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .consult-banner h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 5px;
+    }
+
+    .consult-banner p {
+      font-size: 0.92rem;
+      color: #c7c3ba;
+      max-width: 580px;
+    }
+
+    .btn-gold {
+      background: #e5a93c;
+      color: #141413;
+      border: none;
+      padding: 13px 24px;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: opacity 0.15s ease;
+    }
+
+    .btn-gold:hover {
+      opacity: 0.92;
+    }
+
+    /* Registered Entity Verification Ledger (#verification) */
+    .verification-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border);
+      border-left: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .v-cell {
+      padding: 20px 22px;
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .v-cell span {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    .v-cell strong {
+      display: block;
+      font-size: 0.93rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 40px 0 52px;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .footer-links a {
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink);
+      text-decoration: underline;
+    }
+
+    /* Smart Quick-Quote Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(16, 16, 15, 0.62);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 28px 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-top h3 {
+      font-size: 1.22rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .modal-top p {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .modal-close {
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      width: 32px;
+      height: 32px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-secondary);
+      margin-bottom: 6px;
+    }
+
+    .field select,
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #c9c4b9;
+      border-radius: 7px;
+      background: #faf9f6;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .field textarea {
+      resize: vertical;
+      min-height: 76px;
+    }
+
+    .field select:focus,
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--ink);
+      background: #ffffff;
+    }
+
+    .send-channels {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .send-channels .btn-full {
+      grid-column: 1 / -1;
+    }
+
+    .channel-note {
+      margin-top: 12px;
+      font-size: 0.79rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+
+    .toast-feedback {
+      display: none;
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: 6px;
+      background: var(--accent-bg);
+      border: 1px solid #ecc985;
+      color: #7c4d05;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .service-module {
+        grid-template-columns: 1fr;
+      }
+
+      .srv-media {
+        border-left: none;
+        border-top: 1px solid var(--border);
+        aspect-ratio: 16 / 10;
+      }
+
+      .staging-feature {
+        grid-template-columns: 1fr;
+      }
+
+      .staging-photo {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .craft-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .software-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .verification-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .main-nav a.nav-item {
+        display: none;
+      }
+
+      .hero {
+        padding: 36px 0 44px;
+      }
+
+      .hero-facts {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .srv-content {
+        padding: 24px 22px;
+      }
+
+      .srv-specs {
+        grid-template-columns: 1fr;
+      }
+
+      .staging-info {
+        padding: 24px 22px;
+      }
+
+      .craft-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .software-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .verification-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .send-channels {
+        grid-template-columns: 1fr;
+      }
+
+      .consult-banner {
+        padding: 26px 22px;
+      }
+    }
   </style>
 </head>
+
 <body>
 
-  <!-- Header Navigation -->
-  <header>
-    <div class="logo-area">
-      <img src="asvs_logo.svg" alt="ASVS Logo" class="brand-logo-img" />
-      <div class="brand-title">ASV SOLUTIONS</div>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand-link">
+        <img src="asvs_logo.svg" alt="ASV Solutions Emblem" class="brand-logo">
+        <div class="brand-names">
+          <strong>ASV Solutions</strong>
+          <span>A.E. CCTV &amp; Computer Installation Services</span>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="#services" class="nav-item">Services</a>
+        <a href="#deployments" class="nav-item">Field Gallery</a>
+        <a href="#software" class="nav-item">Software</a>
+        <a href="#verification" class="nav-item">Verification</a>
+        <button type="button" class="btn-primary" onclick="openQuoteModal('General Engineering Inquiry')">Request a
+          Quote</button>
+      </nav>
     </div>
-    <nav class="nav-links">
-      <a href="#services">Services</a>
-      <a href="#software">Software Suite</a>
-      <a href="#verification">Legal & Verification</a>
-      <a href="mailto:mr.arvin03@gmail.com" class="btn-contact">Contact Us</a>
-    </nav>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero: Showroom & Engineering Consultation Anchor (Photo 1 of 9) -->
   <section class="hero">
-    <div class="dti-badge">
-      &#128737; DTI Registered Business Name No. 8285425
-    </div>
-    <h1>Enterprise Security Systems, IT Infrastructure & Engineering Software</h1>
-    <p>A.E. CCTV AND COMPUTER INSTALLATION SERVICES (ASV Solutions) delivers professional high-precision surveillance, network architecture, and mission-critical engineering applications.</p>
-  </section>
-
-  <!-- Services Division -->
-  <section id="services">
-    <h2 class="section-title">Core Service Ecosystem</h2>
-    <div class="divisions-grid">
-      <div class="division-card">
-        <div class="icon">&#128249;</div>
-        <h3>CCTV & Smart Security Surveillance</h3>
-        <p>Industrial AI-powered CCTV engineering, IP camera architectures, NVR central telemetry, remote viewing setups, and perimeter security for commercial, industrial, and residential projects.</p>
-      </div>
-
-      <div class="division-card">
-        <div class="icon">&#128421;</div>
-        <h3>IT Infrastructure & Network Systems</h3>
-        <p>Enterprise structured cabling, FTTH GPON/EPON OLT telemetry &amp; optical monitoring (Optical Watcher), high-performance router configuration (MikroTik Load Balancing &amp; Failover), localized servers, Wi-Fi mesh design, and hardware maintenance.</p>
-      </div>
-
-      <div class="division-card">
-        <div class="icon">&#9889;</div>
-        <h3>Software Engineering & Digital Solutions</h3>
-        <p>Architecting autonomous mobile, web, and desktop applications for technical, telecom, and retail industries, including electrical calculation engines, ISP optical triage &amp; lineman dispatch platforms, FIFO hardware POS systems, and CAD takeoff tools.</p>
-      </div>
-    </div>
-  </section>
-
-  <div id="software"></div>
-  <!-- Software Showcase 1: OPTICAL WATCHER (ISP Fiber Telemetry & Lineman Dispatch OS) -->
-  <section id="optical-watcher" class="optical-watcher-showcase" style="background: radial-gradient(circle at center, #0e192d 0%, #0a0c10 72%); border-bottom: 1px solid #1e293b; padding: 5rem 1.5rem;">
-    <div class="showcase-container">
-      <div class="showcase-text">
-        <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 0.85rem;">
-          <div class="tag" style="background: rgba(37, 99, 235, 0.16); border: 1px solid #3b82f6; color: #60a5fa; margin-bottom: 0;">FTTH NOC TELEMETRY &amp; FIELD DISPATCH</div>
-          <div class="tag" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.45); display: inline-flex; align-items: center; gap: 6px; margin-bottom: 0;">
-            <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #10b981; box-shadow: 0 0 10px #10b981;"></span>
-            ZERO-VPN CLOUD RELAY
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">DTI &amp; BIR Registered &nbsp;&middot;&nbsp; Camarines Norte</div>
+          <h1>CCTV, Wi-Fi, Computers &amp; Creative Services.</h1>
+          <p class="hero-lead">
+            <strong>ASV Solutions</strong> (A.E. CCTV and Computer Installation Services) helps homes, stores, and schools with neat CCTV installs, reliable internet, computer setup, video &amp; logo design, and CAD floor plans.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn-primary"
+              onclick="openQuoteModal('Site Inspection & Project Quotation')">Get a Free Quote</button>
+            <a href="#services" class="btn-outline">View Our Services</a>
           </div>
-        </div>
-
-        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 0.65rem;">
-          <img src="optical_watcher_icon.svg" alt="Optical Watcher Logo" style="width: 44px; height: 44px; border-radius: 11px; border: 1px solid rgba(59, 130, 246, 0.45); box-shadow: 0 8px 20px rgba(0,0,0,0.5);" />
-          <h2 style="margin-bottom: 0;">Optical Watcher: Fiber NOC &amp; Dispatch</h2>
-        </div>
-
-        <p style="color: #60a5fa; font-weight: 700; font-size: 1.08rem; margin-bottom: 1rem;">
-          Spot Weak Fiber Signals Before Subscribers Complain. Dispatch Linemen with Verified Before &rarr; After dBm Proof.
-        </p>
-
-        <p>A purpose-built FTTH GPON/EPON Optical Telemetry, PPPoE Session Auditor, and Field Technician Dispatch application engineered for local WISP and Fiber ISP operators. Connects directly to MikroTik BNG routers and VSOL/GPON OLTs through an encrypted cloud relay—working seamlessly over standard Wi-Fi or mobile data with zero VPN complexity.</p>
-
-        <ul class="feature-list">
-          <li>
-            <span class="feature-icon" style="color: #3b82f6;">&#10003;</span>
-            <div><strong>Automated Priority Triage &amp; Flapper Scoring</strong>: Continuously polls OLT optical transceivers and MikroTik PPPoE sessions every 2 minutes, ranking subscribers by optical loss (<code>dBm</code>), 1H/6H/24H disconnect flaps, and AI root-cause hints.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #10b981;">&#10003;</span>
-            <div><strong>Before &rarr; After Optical Repair Proof</strong>: When a lineman re-splices a drop cable or cleans an SC/APC connector, tapping <em>"Mark Fixed &amp; Verify dBm"</em> triggers a live OLT laser re-read to log tamper-proof optical recovery (e.g., <code>-29.4 dBm &rarr; -19.8 dBm</code>).</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #3b82f6;">&#10003;</span>
-            <div><strong>Role-Based Technician Privacy Gatekeeper</strong>: Protect your business data—Area Technicians only see active alerts or assigned tickets while healthy subscriber lists, IP pools, MAC addresses, and billing plans remain strictly hidden.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #10b981;">&#10003;</span>
-            <div><strong>30-Day Optical dBm Trend &amp; Outage Timeline</strong>: Visualizes laser power degradation alongside exact PPPoE disconnect markers so you can distinguish physical fiber bends from customer power brownouts.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #10b981;">&#10003;</span>
-            <div><strong>Active Multi-WAN Uplink Health &amp; Quota Guard</strong>: Continuously probes primary fiber and backup satellite WAN uplinks (Ethernet link speed, gateway RTT, internet loss, and monthly GB quota bars) with 1-tap routing policy switching and upstream correlation so linemen never confuse an ISP slowdown with a fiber drop.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #3b82f6;">&#10003;</span>
-            <div><strong>1-Tap Remote Diagnostics (Re-Read, Ping &amp; Kick)</strong>: Trigger instant OLT optical refreshes, run 4-packet ICMP latency checks, or renegotiate stale PPPoE sessions directly from your phone.</div>
-          </li>
-        </ul>
-
-        <div class="banaag-cta-group">
-          <a href="Optical_Watcher_v1.1.0.apk" class="btn-download-plusfocus" style="background: linear-gradient(135deg, #2563eb 0%, #10b981 100%); color: #ffffff !important; box-shadow: 0 0 28px rgba(37, 99, 235, 0.45);" download="Optical_Watcher_v1.1.0.apk">
-            <span>📥</span> Download Optical Watcher v1.1.0 APK
-          </a>
-          <a href="mailto:mr.arvin03@gmail.com?subject=Inquiry%3A%20Optical%20Watcher%20ISP%20Telemetry" class="btn-specs-banaag">
-            <span>📡</span> Request ISP Integration
-          </a>
-        </div>
-      </div>
-
-      <!-- Authentic 1:1 Light-Mode Editorial Phone Mockup for Optical Watcher -->
-      <div class="showcase-img" style="flex-direction: column; align-items: center;">
-        <div class="phone-mockup-wrapper" style="background: #f7f8fa; border-color: #1e293b; box-shadow: 0 25px 60px rgba(0, 0, 0, 0.9), 0 0 50px rgba(37, 99, 235, 0.25);">
-          <div class="phone-notch" style="background: #0f172a;">
-            <div class="notch-speaker" style="background: #334155;"></div>
-            <div class="notch-camera" style="background: #1e293b; border-color: #475569;"></div>
-          </div>
-
-          <div class="phone-screen-container" id="optiwatchPhoneScreen" style="background: #f7f8fa; color: #111827; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-
-            <!-- SLIDE 0: PRIORITY TRIAGE DASHBOARD (1:1 NocTheme Light UI) -->
-            <div class="carousel-slide active" data-ow-slide="0" style="padding: 32px 14px 18px; background: #f7f8fa; color: #111827;">
-              <!-- AppBar -->
-              <div style="background: #ffffff; margin: -32px -14px 10px; padding: 32px 14px 10px; border-bottom: 1px solid #e5e7eb;">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
-                  <div>
-                    <div style="font-size: 1.05rem; font-weight: 800; color: #111827; letter-spacing: -0.4px; line-height: 1.15;">Optical Watcher</div>
-                    <div style="font-size: 0.64rem; color: #6b7280;">Laniton Fiber &middot; OWNER</div>
-                  </div>
-                  <div style="display: flex; gap: 6px; align-items: center;">
-                    <span onclick="setOptiwatchSlide(2)" style="cursor: pointer; background: #f1f5f9; border: 1px solid #e5e7eb; border-radius: 8px; padding: 4px 7px; font-size: 0.65rem; font-weight: 600; color: #0f172a;" title="Team & Field Access">&#128101; Team</span>
-                    <span style="background: #eff6ff; border: 1px solid #bfdbfe; color: #2563eb; font-size: 0.6rem; font-weight: 700; padding: 3px 7px; border-radius: 99px;">24H</span>
-                  </div>
-                </div>
-
-                <!-- 4 Metric Cards Row -->
-                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-bottom: 8px;">
-                  <div style="background: #f1f5f9; border: 1.2px solid rgba(15,23,42,0.4); border-radius: 10px; padding: 6px;">
-                    <div style="font-size: 0.92rem; font-weight: 800; color: #0f172a; line-height: 1.1;">54</div>
-                    <div style="font-size: 0.56rem; font-weight: 600; color: #6b7280;">Total</div>
-                  </div>
-                  <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 6px;">
-                    <div style="font-size: 0.92rem; font-weight: 800; color: #059669; line-height: 1.1;">51</div>
-                    <div style="font-size: 0.56rem; font-weight: 600; color: #6b7280;">Online</div>
-                  </div>
-                  <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 6px;">
-                    <div style="font-size: 0.92rem; font-weight: 800; color: #d97706; line-height: 1.1;">2</div>
-                    <div style="font-size: 0.56rem; font-weight: 600; color: #6b7280;">Flappers</div>
-                  </div>
-                  <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 6px;">
-                    <div style="font-size: 0.92rem; font-weight: 800; color: #dc2626; line-height: 1.1;">2</div>
-                    <div style="font-size: 0.56rem; font-weight: 600; color: #6b7280;">Critical</div>
-                  </div>
-                </div>
-
-                <!-- Filter Pills -->
-                <div style="display: flex; gap: 4px; overflow: hidden;">
-                  <span style="background: #0f172a; color: #ffffff; font-size: 0.58rem; font-weight: 600; padding: 3px 9px; border-radius: 99px;">All</span>
-                  <span style="background: #ffffff; color: #6b7280; border: 1px solid #e5e7eb; font-size: 0.58rem; font-weight: 500; padding: 3px 8px; border-radius: 99px;">Critical</span>
-                  <span style="background: #ffffff; color: #6b7280; border: 1px solid #e5e7eb; font-size: 0.58rem; font-weight: 500; padding: 3px 8px; border-radius: 99px;">Flappers</span>
-                  <span style="background: #ffffff; color: #6b7280; border: 1px solid #e5e7eb; font-size: 0.58rem; font-weight: 500; padding: 3px 8px; border-radius: 99px;">Healthy</span>
-                </div>
-              </div>
-
-              <!-- Section Header -->
-              <div style="display: flex; justify-content: space-between; align-items: center; padding: 0 2px 5px; font-size: 0.56rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.6px;">
-                <span>PRIORITY RANKING</span>
-                <span>54 active</span>
-              </div>
-
-              <!-- Clean Triage Card List (Anonymized Subscriber Identities) -->
-              <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column;">
-                <!-- Row 1: Critical Weak Signal -->
-                <div onclick="setOptiwatchSlide(1)" style="cursor: pointer; padding: 9px 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 7px;">
-                  <span style="width: 14px; font-size: 0.62rem; font-weight: 600; color: #9ca3af;">1</span>
-                  <span style="width: 7px; height: 7px; border-radius: 50%; background: #dc2626; flex-shrink: 0;"></span>
-                  <div style="flex: 1; min-width: 0;">
-                    <div style="font-size: 0.74rem; font-weight: 700; color: #111827; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Sub-014 &bull; NAP-04 Port 2</div>
-                    <div style="font-size: 0.6rem; font-weight: 600; color: #dc2626;">3 drops (1h) &middot; Critical weak signal</div>
-                  </div>
-                  <span style="background: #fef2f2; color: #dc2626; font-size: 0.62rem; font-weight: 700; padding: 3px 6px; border-radius: 6px; font-variant-numeric: tabular-nums;">-28.9 dBm</span>
-                </div>
-
-                <!-- Row 2: Offline LOS -->
-                <div onclick="setOptiwatchSlide(1)" style="cursor: pointer; padding: 9px 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 7px;">
-                  <span style="width: 14px; font-size: 0.62rem; font-weight: 600; color: #9ca3af;">2</span>
-                  <span style="width: 7px; height: 7px; border-radius: 50%; background: #dc2626; flex-shrink: 0;"></span>
-                  <div style="flex: 1; min-width: 0;">
-                    <div style="font-size: 0.74rem; font-weight: 700; color: #111827;">Sub-021 &bull; NAP-02 Port 7</div>
-                    <div style="font-size: 0.6rem; font-weight: 600; color: #dc2626;">PON LOS / Drop Fiber Check</div>
-                  </div>
-                  <span style="background: #fef2f2; color: #dc2626; font-size: 0.6rem; font-weight: 600; padding: 3px 7px; border-radius: 6px;">Offline</span>
-                </div>
-
-                <!-- Row 3: Marginal Flapper -->
-                <div style="padding: 9px 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 7px;">
-                  <span style="width: 14px; font-size: 0.62rem; font-weight: 600; color: #9ca3af;">3</span>
-                  <span style="width: 7px; height: 7px; border-radius: 50%; background: #d97706; flex-shrink: 0;"></span>
-                  <div style="flex: 1; min-width: 0;">
-                    <div style="font-size: 0.74rem; font-weight: 700; color: #111827;">Sub-018 &bull; NAP-03 Port 4</div>
-                    <div style="font-size: 0.6rem; font-weight: 500; color: #d97706;">2 drops (24h) &middot; Weak signal</div>
-                  </div>
-                  <span style="background: #fffbeb; color: #d97706; font-size: 0.62rem; font-weight: 700; padding: 3px 6px; border-radius: 6px;">-25.8 dBm</span>
-                </div>
-
-                <!-- Row 4: Healthy -->
-                <div style="padding: 9px 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 7px;">
-                  <span style="width: 14px; font-size: 0.62rem; font-weight: 600; color: #9ca3af;">4</span>
-                  <span style="width: 7px; height: 7px; border-radius: 50%; background: #059669; flex-shrink: 0;"></span>
-                  <div style="flex: 1; min-width: 0;">
-                    <div style="font-size: 0.74rem; font-weight: 700; color: #111827;">Sub-008 &bull; NAP-01 Port 1</div>
-                    <div style="font-size: 0.6rem; color: #6b7280;">Online &middot; 2d 14h uptime</div>
-                  </div>
-                  <span style="background: #ecfdf5; color: #059669; font-size: 0.62rem; font-weight: 700; padding: 3px 6px; border-radius: 6px;">-19.4 dBm</span>
-                </div>
-
-                <!-- Row 5: Healthy -->
-                <div style="padding: 9px 10px; border-bottom: 1px solid #f1f5f9; display: flex; align-items: center; gap: 7px;">
-                  <span style="width: 14px; font-size: 0.62rem; font-weight: 600; color: #9ca3af;">5</span>
-                  <span style="width: 7px; height: 7px; border-radius: 50%; background: #059669; flex-shrink: 0;"></span>
-                  <div style="flex: 1; min-width: 0;">
-                    <div style="font-size: 0.74rem; font-weight: 700; color: #111827;">Sub-012 &bull; NAP-01 Port 5</div>
-                    <div style="font-size: 0.6rem; color: #6b7280;">Online &middot; 2d 14h uptime</div>
-                  </div>
-                  <span style="background: #ecfdf5; color: #059669; font-size: 0.62rem; font-weight: 700; padding: 3px 6px; border-radius: 6px;">-18.7 dBm</span>
-                </div>
-
-                <!-- Row 6: Healthy -->
-                <div style="padding: 9px 10px; display: flex; align-items: center; gap: 7px;">
-                  <span style="width: 14px; font-size: 0.62rem; font-weight: 600; color: #9ca3af;">6</span>
-                  <span style="width: 7px; height: 7px; border-radius: 50%; background: #059669; flex-shrink: 0;"></span>
-                  <div style="flex: 1; min-width: 0;">
-                    <div style="font-size: 0.74rem; font-weight: 700; color: #111827;">Sub-003 &bull; NAP-01 Port 3</div>
-                    <div style="font-size: 0.6rem; color: #6b7280;">Online &middot; 5d 11h uptime</div>
-                  </div>
-                  <span style="background: #ecfdf5; color: #059669; font-size: 0.62rem; font-weight: 700; padding: 3px 6px; border-radius: 6px;">-17.9 dBm</span>
-                </div>
-              </div>
+          <div class="hero-facts">
+            <div class="fact-item">
+              <strong>Quality Work</strong>
+              <span>Tested hardware &amp; neat wiring</span>
             </div>
+            <div class="fact-item">
+              <strong>Official Receipts</strong>
+              <span>DTI &amp; BIR registered local business</span>
+            </div>
+            <div class="fact-item">
+              <strong>One-Stop Team</strong>
+              <span>Install, software, design &amp; plans</span>
+            </div>
+          </div>
+        </div>
 
-            <!-- SLIDE 1: SUBSCRIBER OPTICAL TIMELINE & REPAIR PROOF -->
-            <div class="carousel-slide" data-ow-slide="1" style="padding: 32px 14px 18px; background: #f7f8fa; color: #111827;">
-              <!-- AppBar -->
-              <div style="background: #ffffff; margin: -32px -14px 10px; padding: 32px 14px 9px; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
-                <div>
-                  <div style="font-size: 0.92rem; font-weight: 800; color: #111827;">Sub-014 &bull; NAP-04 Port 2</div>
-                  <div style="font-size: 0.6rem; color: #6b7280;">10.20.0.xx &middot; EPON0/1:14</div>
-                </div>
-                <div style="display: flex; gap: 5px;">
-                  <span style="background: #f1f5f9; padding: 4px 6px; border-radius: 6px; font-size: 0.65rem;" title="Re-read dBm">&#128260;</span>
-                  <span style="background: #eff6ff; color: #2563eb; padding: 4px 6px; border-radius: 6px; font-size: 0.65rem; font-weight: 700;" title="Ping Test">PING</span>
-                  <span style="background: #fef2f2; color: #dc2626; padding: 4px 6px; border-radius: 6px; font-size: 0.65rem;" title="Reconnect Session">&#9211;</span>
-                </div>
-              </div>
+        <div class="hero-card">
+          <div class="hero-photo-wrap">
+            <img src="images/work/01-showroom-consultation.jpg"
+              alt="Vincent Arrogante at the ASV Solutions CCTV and Networking Solutions Consultation Desk">
+          </div>
+          <div class="hero-caption">
+            <strong>Project Consultation &amp; Hardware Display</strong>
+            <span>San Lorenzo Ruiz, CamNorte</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-              <!-- Diagnostic Overview Card -->
-              <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 10px; margin-bottom: 8px;">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 7px;">
-                  <div style="display: flex; align-items: center; gap: 5px;">
-                    <span style="width: 8px; height: 8px; border-radius: 50%; background: #059669;"></span>
-                    <span style="font-size: 0.72rem; font-weight: 700; color: #059669;">Online</span>
-                    <span style="font-size: 0.62rem; color: #6b7280;">&middot; Restored (14m)</span>
-                  </div>
-                  <span style="background: #ecfdf5; color: #059669; font-size: 0.56rem; font-weight: 700; padding: 2px 7px; border-radius: 6px;">HEALTHY</span>
-                </div>
+  <!-- 01-03 Core Engineering Services (Split Modules + Photos 2, 3, 4 of 9 — Scope Only, Zero Prices) -->
+  <section id="services" class="block">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Our Services</div>
+          <h2>What We Can Do For You</h2>
+        </div>
+        <p>Clear, reliable workmanship with neat wiring and no hidden fees. Tell us what you need and we'll send a
+          written quote.</p>
+      </div>
 
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-bottom: 8px;">
-                  <div style="background: #f7f8fa; border-radius: 8px; padding: 7px;">
-                    <div style="font-size: 0.52rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.5px;">OPTICAL POWER</div>
-                    <div style="font-size: 1.05rem; font-weight: 800; color: #059669; margin-top: 2px;">-19.80 <small style="font-size:0.6rem;font-weight:500;color:#6b7280;">dBm</small></div>
-                    <div style="font-size: 0.58rem; font-weight: 600; color: #059669;">Healthy signal</div>
-                  </div>
-                  <div style="background: #f7f8fa; border-radius: 8px; padding: 7px;">
-                    <div style="font-size: 0.52rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.5px;">DISCONNECTS</div>
-                    <div style="display: flex; gap: 3px; margin: 4px 0;">
-                      <span style="background:#fff;border:1px solid #e5e7eb;font-size:0.55rem;font-weight:700;padding:1px 4px;border-radius:4px;">1H:0</span>
-                      <span style="background:#fffbeb;border:1px solid #fde68a;color:#d97706;font-size:0.55rem;font-weight:700;padding:1px 4px;border-radius:4px;">6H:3</span>
-                      <span style="background:#fffbeb;border:1px solid #fde68a;color:#d97706;font-size:0.55rem;font-weight:700;padding:1px 4px;border-radius:4px;">24H:3</span>
-                    </div>
-                    <div style="font-size: 0.58rem; font-weight: 600; color: #059669;">Line stabilized</div>
-                  </div>
-                </div>
+      <div class="service-modules">
+        <!-- Service 01 + Photo 09-dual-lens-ptz-calibration.jpg -->
+        <article class="service-module">
+          <div class="srv-content">
+            <div>
+              <div class="srv-label">CCTV &amp; Security</div>
+              <h3>CCTV Camera Installation &amp; Repair</h3>
+              <p>Keep an eye on your home, store, or office 24/7 from your phone — with neat hidden wiring, clear night
+                vision, and reliable recording even during power outages.</p>
+              <ul class="srv-specs">
+                <li>Indoor &amp; Outdoor CCTV Camera Packages</li>
+                <li>Solar-Powered Cameras (No Electricity Needed)</li>
+                <li>Neat Weatherproof Wiring &amp; Covers</li>
+                <li>Phone Viewing Setup &amp; Repair / Cleaning</li>
+              </ul>
+            </div>
+            <div class="srv-footer">
+              <span class="srv-note">Residential, Commercial &amp; Campus Perimeters</span>
+              <button type="button" class="btn-outline" onclick="openQuoteModal('CCTV & Security Surveillance')">Request
+                Security Quote &rarr;</button>
+            </div>
+          </div>
+          <div class="srv-media">
+            <img src="images/work/09-dual-lens-ptz-calibration.jpg"
+              alt="On-site mounting and mobile calibration of a dual-lens outdoor PTZ camera with solar panel and PVC conduit">
+          </div>
+        </article>
 
-                <!-- AI Diagnostic Hint -->
-                <div style="background: #eff6ff; border-radius: 8px; padding: 6px 8px; font-size: 0.6rem; color: #1e3a8a; line-height: 1.35;">
-                  &#128161; <strong>AI Triage:</strong> Optical power recovered by +9.1 dB after SC/APC patch cord replacement at NAP-04.
-                </div>
-              </div>
+        <!-- Service 02 + Photo 04-campus-fiber-pvc-node.jpg -->
+        <article class="service-module">
+          <div class="srv-content">
+            <div>
+              <div class="srv-label">Internet &amp; Wi-Fi</div>
+              <h3>Fiber Networking, Wi-Fi &amp; Hotspot Setup</h3>
+              <p>Fast, stable internet across every room or building. We connect multiple buildings via fiber, combine
+                two internet providers so you never lose connection, and set up outdoor Wi-Fi.</p>
+              <ul class="srv-specs">
+                <li>Multi-Building Fiber Internet Connections</li>
+                <li>Backup Internet Setup (Auto-Switch When Down)</li>
+                <li>Clean Wall-Mounted Cabling &amp; Routers</li>
+                <li>Commercial &amp; Community Wi-Fi Hotspots</li>
+              </ul>
+            </div>
+            <div class="srv-footer">
+              <span class="srv-note">Schools, Offices, Multi-Storey Buildings &amp; Storefronts</span>
+              <button type="button" class="btn-outline"
+                onclick="openQuoteModal('Structured Network, Fiber & Managed Wi-Fi')">Request Network Quote
+                &rarr;</button>
+            </div>
+          </div>
+          <div class="srv-media">
+            <img src="images/work/04-campus-fiber-pvc-node.jpg"
+              alt="Wall-mounted Campus Optical Fiber Distribution Switch, Media Converter, EdgeRouter X, and PVC Cable Raceway">
+          </div>
+        </article>
 
-              <!-- Mark Fixed & Record dBm Proof Button -->
-              <div style="background: #ffffff; border: 1.2px solid rgba(5,150,105,0.45); color: #059669; border-radius: 10px; padding: 7px; text-align: center; font-size: 0.68rem; font-weight: 700; margin-bottom: 8px;">
-                &#10004; Mark Fixed &amp; Record dBm Proof
-              </div>
+        <!-- Service 03 + Photo 05-multiwan-cctv-staging.jpg -->
+        <article class="service-module">
+          <div class="srv-content">
+            <div>
+              <div class="srv-label">Computers &amp; Backup Power</div>
+              <h3>Computer Setup, POS &amp; Brownout Backup</h3>
+              <p>Every router, camera recorder, and computer is pre-tested and neatly labeled before installation — plus
+                battery backups so your Wi-Fi and CCTV stay on during brownouts.</p>
+              <ul class="srv-specs">
+                <li>Pre-Tested &amp; Clearly Labeled Equipment</li>
+                <li>Battery Backup for Wi-Fi &amp; CCTV (Brownout-Proof)</li>
+                <li>Store Checkout / POS System Setup</li>
+                <li>PC / Laptop Setup, Repair &amp; Speed-Up</li>
+              </ul>
+            </div>
+            <div class="srv-footer">
+              <span class="srv-note">Turnkey Pre-Configured Hardware &amp; After-Sales Support</span>
+              <button type="button" class="btn-outline"
+                onclick="openQuoteModal('IT Systems, Backup Power & POS')">Request Systems Quote &rarr;</button>
+            </div>
+          </div>
+          <div class="srv-media">
+            <img src="images/work/05-multiwan-cctv-staging.jpg"
+              alt="Bench staging of Multi-WAN Router, Gigabit Fiber Switch, 8-Channel DVR/NVR, Dual DC UPS, and Velcro-Bundled Patch Cabling">
+          </div>
+        </article>
 
-              <!-- Optical Power Trend Chart SVG -->
-              <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 10px; margin-bottom: 8px;">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
-                  <span style="font-size: 0.72rem; font-weight: 700; color: #111827;">Optical Power Trend (24H)</span>
-                  <span style="font-size: 0.56rem; color: #9ca3af;">720 readings</span>
-                </div>
-                <svg viewBox="0 0 260 82" style="width: 100%; height: 78px; background: #f8fafc; border-radius: 8px; border: 1px solid #f1f5f9;">
-                  <!-- Threshold Guide Lines -->
-                  <line x1="0" y1="22" x2="260" y2="22" stroke="#10b981" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.5"/>
-                  <line x1="0" y1="56" x2="260" y2="56" stroke="#dc2626" stroke-width="0.7" stroke-dasharray="3,3" opacity="0.6"/>
-                  <!-- Disconnect Red Event Marker -->
-                  <line x1="155" y1="0" x2="155" y2="82" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="2,2"/>
-                  <!-- Optical Curve: Degraded (-28.9 dBm) -> Spliced Recovery (-19.8 dBm) -->
-                  <path d="M 8 52 L 45 54 L 85 62 L 125 66 L 152 68 L 164 20 L 210 19 L 252 19" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
-                  <circle cx="152" cy="68" r="3" fill="#dc2626"/>
-                  <circle cx="164" cy="20" r="3.2" fill="#059669"/>
-                  <circle cx="252" cy="19" r="3.2" fill="#059669"/>
+        <!-- Service 04 + Photo 10-creative-multimedia-studio.jpg -->
+        <article class="service-module">
+          <div class="srv-content">
+            <div>
+              <div class="srv-label">Video &amp; Design</div>
+              <h3>Video Editing, Logo Design &amp; Graphics</h3>
+              <p>Professional promo videos, logos, edited photos, and ready-to-print posters or tarpaulins to help your
+                business look trustworthy and attract more customers.</p>
+              <ul class="srv-specs">
+                <li>Promo Videos, Reels &amp; Event Highlights</li>
+                <li>Business Logos &amp; Brand Design</li>
+                <li>Photo Editing &amp; Facebook Page Graphics</li>
+                <li>Tarpaulins, Flyers, Menus &amp; Stickers</li>
+              </ul>
+            </div>
+            <div class="srv-footer">
+              <span class="srv-note">Digital Campaigns, Storefront Branding &amp; Corporate AVPs</span>
+              <button type="button" class="btn-outline"
+                onclick="openQuoteModal('Video Editing, Logo & Graphic Design')">Request Creative Quote &rarr;</button>
+            </div>
+          </div>
+          <div class="srv-media">
+            <img src="images/work/10-creative-multimedia-studio.jpg"
+              alt="ASV Solutions Creative Multimedia Workstation with Dual Monitors, Focusrite Audio Interface, and RAID Storage"
+              loading="lazy">
+          </div>
+        </article>
+
+        <!-- Service 05 + Photo 11-cad-drafting.jpg -->
+        <article class="service-module">
+          <div class="srv-content">
+            <div>
+              <div class="srv-label">CAD &amp; Plans</div>
+              <h3>CAD Drafting &amp; Floor Plan Drawings</h3>
+              <p>Clean, accurate digital and printed plans for homes, stores, and buildings — showing exact electrical,
+                CCTV, and Wi-Fi cable locations for permits, contractors, and easy maintenance.</p>
+              <ul class="srv-specs">
+                <li>Electrical &amp; Lighting Floor Plans</li>
+                <li>CCTV Camera &amp; Cable Placement Plans</li>
+                <li>Office &amp; Building Wi-Fi / Network Layouts</li>
+                <li>Updated Plans &amp; Ready-to-Print PDFs</li>
+              </ul>
+            </div>
+            <div class="srv-footer">
+              <span class="srv-note">Editable CAD &amp; Print-Ready PDF Files</span>
+              <button type="button" class="btn-outline"
+                onclick="openQuoteModal('CAD Drafting & Technical Layouts')">Request Drafting Quote &rarr;</button>
+            </div>
+          </div>
+          <div class="srv-media">
+            <img src="images/work/11-cad-drafting.jpg"
+              alt="ASV Solutions Dual-Monitor CAD Drafting Workstation with Floor Plans and Printed Blueprint"
+              loading="lazy">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Field Execution & Technical Craftsmanship (Photos 5, 6, 7, 8, 9 of 9) -->
+  <section id="deployments" class="block">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Our Work</div>
+          <h2>Real Setups, Neat &amp; Tested</h2>
+        </div>
+        <p>From preparing equipment at our shop to installing and testing every wire on site — done directly by our
+          team.</p>
+      </div>
+
+      <!-- Wide Feature Card: Photo 06-hardware-kit-staging.jpg -->
+      <article class="staging-feature">
+        <div class="staging-photo">
+          <img src="images/work/06-hardware-kit-staging.jpg"
+            alt="Multi-node dual-band wireless routers, optical fiber media converters, and sealed patch cables staged for deployment"
+            loading="lazy">
+        </div>
+        <div class="staging-info">
+          <div class="meta">Before Installation</div>
+          <h3>Pre-Configured Routers &amp; Project Kits</h3>
+          <p>For multi-room and multi-building projects, every router, converter, and cable is set up and tested in our
+            shop first — so installation at your place is fast and hassle-free.</p>
+          <div class="staging-checklist">
+            <span class="staging-pill">Ready-to-Plug Routers</span>
+            <span class="staging-pill">Fiber Link Modules</span>
+            <span class="staging-pill">Tested Cables</span>
+            <span class="staging-pill">Organized Labeling</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4-Column Vertical Technician Action Strip: Photos 03, 02, 07, 08 -->
+      <div class="craft-grid">
+        <article class="craft-card">
+          <div class="craft-img">
+            <img src="images/work/03-solar-cctv-ladder.jpg"
+              alt="Field engineer on aluminum ladder installing outdoor solar perimeter security camera" loading="lazy">
+          </div>
+          <div class="craft-body">
+            <div class="step-tag">Outdoor Mounting</div>
+            <h3>Solar CCTV Installation</h3>
+            <p>Mounted high for a wider view and direct sunlight so your camera stays charged all day.</p>
+          </div>
+        </article>
+
+        <article class="craft-card">
+          <div class="craft-img">
+            <img src="images/work/02-cat6-termination-cabinet.jpg"
+              alt="Technician crimping RJ45 Cat6 cable beside LAN cable tester and velcro-dressed wall cabinet"
+              loading="lazy">
+          </div>
+          <div class="craft-body">
+            <div class="step-tag">Clean Wiring</div>
+            <h3>Cable Setup &amp; Testing</h3>
+            <p>Every internet cable is properly fitted, tested for strong connection, and neatly tucked into wall covers.</p>
+          </div>
+        </article>
+
+        <article class="craft-card">
+          <div class="craft-img">
+            <img src="images/work/07-fiber-vfl-cleaving.jpg"
+              alt="Technician stripping optical fiber drop cable with precision cleaver and 650nm red laser VFL"
+              loading="lazy">
+          </div>
+          <div class="craft-body">
+            <div class="step-tag">Fiber Optics</div>
+            <h3>Fiber Line Connection &amp; Check</h3>
+            <p>We carefully prep and light-test fiber lines so your internet stays fast and drop-free.</p>
+          </div>
+        </article>
+
+        <article class="craft-card">
+          <div class="craft-img">
+            <img src="images/work/08-cable-prep-tooling.jpg"
+              alt="On-site low-voltage conductor preparation, crimping tools, and field deployment cases"
+              loading="lazy">
+          </div>
+          <div class="craft-body">
+            <div class="step-tag">On-Site Prep</div>
+            <h3>Power &amp; Signal Wiring</h3>
+            <p>Properly cut, measured, and secured camera power lines using the right tools for safe long-term use.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Software & Digital Product Directory (2x3 Clean Editorial Grid) -->
+  <section id="software" class="block">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Our Apps</div>
+          <h2>Apps &amp; Software We Built</h2>
+        </div>
+        <p>Practical Android and web apps we developed for electrical estimates, store sales tracking, internet
+          monitoring, and everyday productivity.</p>
+      </div>
+
+      <div class="software-grid">
+        <!-- 1. BANAAG -->
+        <article id="banaag" class="app-card">
+          <div>
+            <div class="app-top">
+              <img src="BANAAG icon.svg" alt="BANAAG Icon" class="app-icon">
+              <span class="app-tag">Android APK</span>
+            </div>
+            <h3>BANAAG: Electrical Project Director</h3>
+            <p>Offline-capable electrical estimation reference aligned with PEC tables for conductor sizing, breaker
+              coordination, voltage drop checks, single-line diagrams, and bill-of-materials takeoff.</p>
+          </div>
+          <div class="app-links">
+            <a href="https://github.com/asvs-varr/asv-solutions/releases/latest/download/app-release.apk"
+              class="app-link-primary">Download Latest APK &darr;</a>
+            <a href="terms.html" class="app-link-secondary">RA 7920 Notice</a>
+          </div>
+        </article>
+
+        <!-- 2. Sinop POS -->
+        <article id="sinop" class="app-card">
+          <div>
+            <div class="app-top">
+              <img src="sinop-icon.svg" alt="Sinop POS Icon" class="app-icon">
+              <span class="app-tag">Cloud &amp; Offline Web</span>
+            </div>
+            <h3>Sinop: Hardware &amp; Retail POS</h3>
+            <p>Point-of-sale and inventory system tailored for Philippine hardware stores and retail counters,
+              supporting fast item lookup, unit conversions, receivables tracking, and offline continuity.</p>
+          </div>
+          <div class="app-links">
+            <a href="https://hardware-pos-ph.web.app" target="_blank" rel="noopener" class="app-link-primary">Open Web
+              Application &nearr;</a>
+            <button type="button" class="app-link-secondary"
+              style="background:none;border:none;cursor:pointer;font-family:inherit;"
+              onclick="openQuoteModal('Sinop POS Store Deployment')">Deploy for Store</button>
+          </div>
+        </article>
+
+        <!-- 3. Optical Watcher -->
+        <article id="optical-watcher" class="app-card">
+          <div>
+            <div class="app-top">
+              <img src="optical_watcher_icon.svg" alt="Optical Watcher Icon" class="app-icon">
+              <span class="app-tag">FTTH NOC APK</span>
+            </div>
+            <h3>Optical Watcher: Fiber NOC &amp; Dispatch</h3>
+            <p>Optical power telemetry and field technician dispatch companion for local fiber operators, enabling
+              remote PON signal visibility and structured trouble-ticket workflows.</p>
+          </div>
+          <div class="app-links">
+            <a href="Optical_Watcher_v1.1.0.apk" class="app-link-primary">Download v1.1.0 APK &darr;</a>
+            <button type="button" class="app-link-secondary"
+              style="background:none;border:none;cursor:pointer;font-family:inherit;"
+              onclick="openQuoteModal('Optical Watcher ISP Telemetry')">ISP Inquiry</button>
+          </div>
+        </article>
+
+        <!-- 4. Sinag Solar -->
+        <article id="sinag" class="app-card">
+          <div>
+            <div class="app-top">
+              <div class="app-icon-svg" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#b87308" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path
+                    d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                  </path>
                 </svg>
               </div>
-
-              <!-- Field Repair History Proof Card -->
-              <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 8px 10px;">
-                <div style="display: flex; justify-content: space-between; align-items: center;">
-                  <span style="font-size: 0.68rem; font-weight: 800; color: #059669;">-28.9 dBm &rarr; -19.8 dBm</span>
-                  <span style="font-size: 0.55rem; color: #9ca3af;">Verified &bull; Today</span>
-                </div>
-                <div style="font-size: 0.58rem; color: #6b7280; margin-top: 2px;">Re-terminated SC/APC fast connector at NAP-04 &middot; Field Tech #1</div>
-              </div>
+              <span class="app-tag">Engineering Pilot</span>
             </div>
-
-            <!-- SLIDE 2: TEAM & FIELD TECHNICIAN PRIVACY GATEKEEPER -->
-            <div class="carousel-slide" data-ow-slide="2" style="padding: 32px 14px 18px; background: #f7f8fa; color: #111827;">
-              <!-- AppBar -->
-              <div style="background: #ffffff; margin: -32px -14px 10px; padding: 32px 14px 10px; border-bottom: 1px solid #e5e7eb; display: flex; justify-content: space-between; align-items: center;">
-                <div style="font-size: 0.92rem; font-weight: 800; color: #111827;">Team &amp; Field Access</div>
-                <span style="background: #0f172a; color: #ffffff; font-size: 0.58rem; font-weight: 700; padding: 4px 8px; border-radius: 6px;">+ Invite Code</span>
-              </div>
-
-              <!-- Technician Privacy Mode Box -->
-              <div style="font-size: 0.55rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.6px; margin-bottom: 4px;">TECHNICIAN PRIVACY MODE</div>
-              <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 10px; margin-bottom: 10px;">
-                <div style="font-size: 0.72rem; font-weight: 700; color: #111827;">What can Area Technicians see?</div>
-                <div style="font-size: 0.58rem; color: #6b7280; margin: 2px 0 8px; line-height: 1.35;">Healthy subscribers, IPs, MACs, plans, and serial numbers are always hidden from technicians.</div>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
-                  <div style="background: #eff6ff; border: 1.4px solid #2563eb; border-radius: 8px; padding: 7px;">
-                    <div style="font-size: 0.66rem; font-weight: 700; color: #2563eb;">Attention Queue</div>
-                    <div style="font-size: 0.55rem; color: #6b7280;">All active alerts in site</div>
-                  </div>
-                  <div style="background: #f1f5f9; border: 1px solid #e5e7eb; border-radius: 8px; padding: 7px;">
-                    <div style="font-size: 0.66rem; font-weight: 700; color: #111827;">Assigned Only</div>
-                    <div style="font-size: 0.55rem; color: #6b7280;">Only dispatched tickets</div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Active Invite Code Card -->
-              <div style="font-size: 0.55rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.6px; margin-bottom: 4px;">ACTIVE WORKSPACE INVITE</div>
-              <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 9px 11px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center;">
-                <div>
-                  <div style="font-size: 0.82rem; font-weight: 800; color: #0f172a; letter-spacing: 1px; font-family: monospace;">LNT-8492K</div>
-                  <div style="font-size: 0.56rem; color: #6b7280;">Role: Area Technician &middot; Expires in 23h</div>
-                </div>
-                <span style="background: #f1f5f9; border: 1px solid #e5e7eb; color: #0f172a; font-size: 0.58rem; font-weight: 700; padding: 4px 8px; border-radius: 6px;">Copy Code</span>
-              </div>
-
-              <!-- Active Team Members -->
-              <div style="font-size: 0.55rem; font-weight: 700; color: #9ca3af; letter-spacing: 0.6px; margin-bottom: 4px;">TEAM ROSTER &amp; ACCESS CONTROL</div>
-              <div style="background: #ffffff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;">
-                <div style="padding: 8px 10px; border-bottom: 1px solid #f1f5f9; display: flex; justify-content: space-between; align-items: center;">
-                  <div>
-                    <div style="font-size: 0.7rem; font-weight: 700; color: #111827;">NOC Admin (Owner)</div>
-                    <div style="font-size: 0.56rem; color: #059669; font-weight: 700;">OWNER &middot; Full NOC Control</div>
-                  </div>
-                  <span style="background: #ecfdf5; color: #059669; font-size: 0.55rem; font-weight: 700; padding: 2px 7px; border-radius: 99px;">Active</span>
-                </div>
-                <div style="padding: 8px 10px; display: flex; justify-content: space-between; align-items: center;">
-                  <div>
-                    <div style="font-size: 0.7rem; font-weight: 700; color: #111827;">Field Tech #1 (Lineman)</div>
-                    <div style="font-size: 0.56rem; color: #2563eb; font-weight: 600;">TECHNICIAN &middot; Zone A Site</div>
-                  </div>
-                  <span style="background: #fef2f2; border: 1px solid #fecaca; color: #dc2626; font-size: 0.55rem; font-weight: 700; padding: 2px 7px; border-radius: 6px;">Pause Access</span>
-                </div>
-              </div>
-            </div>
-
+            <h3>Sinag: Solar Design Director</h3>
+            <p>Photovoltaic array sizing, hybrid inverter and LiFePO4 battery bank matching, and preliminary solar
+              project takeoff calculator for residential and commercial contractors.</p>
           </div>
-        </div>
+          <div class="app-links">
+            <button type="button" class="app-link-primary"
+              onclick="openQuoteModal('Sinag: Solar Design Director Pilot Access')">Request Pilot Access &rarr;</button>
+          </div>
+        </article>
 
-        <!-- Interactive Indicators for Optical Watcher -->
-        <div class="carousel-indicators" id="optiwatchIndicators">
-          <div class="carousel-dot active" onclick="setOptiwatchSlide(0)" title="Priority Triage Ranking"></div>
-          <div class="carousel-dot" onclick="setOptiwatchSlide(1)" title="Optical dBm Timeline & Repair Proof"></div>
-          <div class="carousel-dot" onclick="setOptiwatchSlide(2)" title="Team & Technician Privacy Mode"></div>
+        <!-- 5. + focus -->
+        <article id="plusfocus" class="app-card">
+          <div>
+            <div class="app-top">
+              <img src="plusfocus_icon.png" alt="+ focus Icon" class="app-icon">
+              <span class="app-tag">Google Play</span>
+            </div>
+            <h3>+ focus: Routine &amp; Deep Work</h3>
+            <p>Minimalist focus timer and daily block execution utility engineered to eliminate context-switching during
+              study, coding, and technical design sessions.</p>
+          </div>
+          <div class="app-links">
+            <a href="https://play.google.com/store/apps/details?id=com.varr.plusfocus" target="_blank" rel="noopener"
+              class="app-link-primary">Google Play Store &nearr;</a>
+            <a href="plusfocus.apk" class="app-link-secondary">Direct APK</a>
+          </div>
+        </article>
+
+        <!-- 6. cash · flow · save -->
+        <article id="cashflow" class="app-card">
+          <div>
+            <div class="app-top">
+              <img src="cashflowsave_icon.png" alt="cash flow save Icon" class="app-icon">
+              <span class="app-tag">Android APK</span>
+            </div>
+            <h3>cash &middot; flow &middot; save</h3>
+            <p>Offline-first personal and small-business ledger for tracking daily cash flow, recurring payables,
+              account balances, and CSV/PDF reports with optional cloud backup.</p>
+          </div>
+          <div class="app-links">
+            <a href="cashflowsave.apk" class="app-link-primary">Download APK &darr;</a>
+            <a href="privacy.html" class="app-link-secondary">Data Privacy</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="consult-banner">
+        <div>
+          <h3>Planning a CCTV, campus fiber, or managed Wi-Fi installation?</h3>
+          <p>Share your site location and target setup for an on-site assessment and formal project quotation.</p>
         </div>
+        <button type="button" class="btn-gold" onclick="openQuoteModal('Project Consultation & Quotation')">Request
+          Project Quotation</button>
       </div>
     </div>
   </section>
 
-  <!-- Software Showcase 2: SINOP POS (Hardware & Retail Operating System) -->
-  <section id="sinop" class="sinop-showcase" style="background: radial-gradient(circle at center, #141c2b 0%, #0a0c10 72%); border-bottom: 1px solid #1e293b; padding: 5rem 1.5rem;">
-    <div class="showcase-container reverse-row">
-      <div class="showcase-text">
-        <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 0.85rem;">
-          <div class="tag" style="background: rgba(245, 158, 11, 0.15); border: 1px solid #f59e0b; color: #fbbf24; margin-bottom: 0;">HARDWARE &amp; RETAIL POS OS</div>
-          <div class="tag" style="background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid rgba(16, 185, 129, 0.45); display: inline-flex; align-items: center; gap: 6px; margin-bottom: 0;">
-            <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #10b981; box-shadow: 0 0 10px #10b981;"></span>
-            LIVE CLOUD &amp; OFFLINE WEB APP
-          </div>
+  <!-- Registered Business Entity Details (#verification for D-U-N-S, Google Play, PayMongo, Maya) -->
+  <section id="verification" class="block">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Corporate Compliance</div>
+          <h2>Registered Business Entity Details</h2>
         </div>
+        <p>Official registration particulars recorded with the Department of Trade and Industry (DTI) and Bureau of
+          Internal Revenue (BIR), Republic of the Philippines.</p>
+      </div>
 
-        <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 0.65rem;">
-          <img src="sinop-icon.svg" alt="Sinop POS Logo" style="width: 44px; height: 44px; border-radius: 11px; border: 1px solid rgba(245, 158, 11, 0.35); box-shadow: 0 8px 20px rgba(0,0,0,0.5);" />
-          <h2 style="margin-bottom: 0;">Sinop: Smart Hardware &amp; Retail POS</h2>
+      <div class="verification-grid">
+        <div class="v-cell">
+          <span>Registered Business Name</span>
+          <strong>A.E. CCTV AND COMPUTER INSTALLATION SERVICES</strong>
         </div>
-
-        <p style="color: #fbbf24; font-weight: 700; font-size: 1.08rem; margin-bottom: 1rem;">
-          Streamline Your Sales. Eliminate Inventory Leaks. Protect Your Margins on Every Customer Discount.
-        </p>
-
-        <p>An enterprise-grade, zero-friction Cloud &amp; Offline Point of Sale (POS) and FIFO Inventory Operating System purpose-built for Philippine hardware stores, construction supply depots, and retail merchants. Engineered so any store owner or cashier can punch sales in 1 tap—across phone, tablet, or desktop, with or without internet.</p>
-
-        <ul class="feature-list">
-          <li>
-            <span class="feature-icon" style="color: #fbbf24;">&#10003;</span>
-            <div><strong>Automated FIFO Batch Price Engine</strong>: Absorbs supplier price hikes seamlessly by selling older inventory batches at their original price first before activating new delivery prices.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #34d399;">&#10003;</span>
-            <div><strong>Profit Guard &amp; Per-Item Discount Controls</strong>: Real-time change (<em>sukli</em>) calculator with item-level discounts, wholesale <em>suki</em> pricing, and <strong>Fixed-Price Locks</strong> for low-margin items like cement and rebars.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #fbbf24;">&#10003;</span>
-            <div><strong>7-Field Delivery Receipt (DR) &amp; Supplier Reorder POs</strong>: Dedicated supplier profiles tracking DR numbers, delivery dates, payment terms (COD / 15–60 Days), cheque numbers issued, capital cost, and 1-click printable Purchase Orders.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #34d399;">&#10003;</span>
-            <div><strong>100% Offline-First PWA + Multi-Device Google Sync</strong>: Continues operating at 0ms speed during Wi-Fi outages and automatically backs up to your private Google Cloud vault via 1-Click Gmail Sign-In.</div>
-          </li>
-          <li>
-            <span class="feature-icon" style="color: #fbbf24;">&#10003;</span>
-            <div><strong>Daily Invoices &amp; 1-Click Excel/CSV Audit</strong>: Complete receipt ledger tracking customer names, gross sales, discounts, net revenue, and exact net profit with instant CSV export.</div>
-          </li>
-        </ul>
-
-        <div class="banaag-cta-group">
-          <a href="https://hardware-pos-ph.web.app" target="_blank" rel="noopener noreferrer" class="btn-download-banaag" style="background: linear-gradient(135deg, #f59e0b 0%, #10b981 100%); color: #05080f !important; box-shadow: 0 0 28px rgba(245, 158, 11, 0.35);">
-            <span>🚀</span> Launch Sinop POS Web App
-          </a>
-          <a href="https://hardware-pos-ph.web.app" target="_blank" rel="noopener noreferrer" class="btn-specs-banaag">
-            <span>⚡</span> Try Live Interactive Demo
-          </a>
+        <div class="v-cell">
+          <span>Operating Brand / Trade Name</span>
+          <strong>ASV Solutions</strong>
         </div>
-      </div>
-
-      <!-- Authentic 1:1 Interactive Web App Window Preview for Sinop POS -->
-      <div class="showcase-img" style="flex-direction: column; align-items: center; flex: 1.25; min-width: 340px;">
-        <div style="width: 100%; max-width: 540px; background: #f8fafc; color: #0f172a; border: 2px solid #cbd5e1; border-radius: 20px; overflow: hidden; box-shadow: 0 25px 60px rgba(0,0,0,0.85), 0 0 45px rgba(245, 158, 11, 0.2); font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align: left;">
-          
-          <!-- Browser Chrome Bar -->
-          <div style="background: #0f172a; padding: 8px 14px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #1e293b;">
-            <div style="display: flex; align-items: center; gap: 6px;">
-              <span style="width: 10px; height: 10px; border-radius: 50%; background: #fb7185;"></span>
-              <span style="width: 10px; height: 10px; border-radius: 50%; background: #fbbf24;"></span>
-              <span style="width: 10px; height: 10px; border-radius: 50%; background: #34d399;"></span>
-            </div>
-            <div style="background: #1e293b; color: #e2e8f0; font-size: 0.68rem; font-weight: 600; padding: 3px 14px; border-radius: 6px; display: flex; align-items: center; gap: 6px;">
-              <span style="color: #34d399;">&#128274;</span> hardware-pos-ph.web.app
-            </div>
-            <span style="font-size: 0.65rem; font-weight: 700; color: #34d399;">PWA Ready</span>
-          </div>
-
-          <!-- Real Sinop Top App Bar -->
-          <div style="background: #ffffff; padding: 10px 14px 0; border-bottom: 1px solid #e2e8f0;">
-            <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 8px;">
-              <div style="display: flex; align-items: center; gap: 8px;">
-                <img src="sinop-icon.svg" alt="Sinop" style="width: 30px; height: 30px; border-radius: 8px;" />
-                <div>
-                  <div style="display: flex; align-items: center; gap: 5px; line-height: 1.1;">
-                    <span style="font-size: 0.78rem; font-weight: 800; color: #0f172a;">Sinop Hardware &amp; Supply</span>
-                    <span style="font-size: 0.56rem; font-weight: 800; background: #d97706; color: #ffffff; padding: 1px 5px; border-radius: 4px;">FIFO POS</span>
-                  </div>
-                  <span style="font-size: 0.6rem; color: #64748b; display: block;">Philippine Retail &amp; Hardware OS</span>
-                </div>
-              </div>
-              <div style="display: flex; align-items: center; gap: 5px;">
-                <div style="display: flex; align-items: center; gap: 4px; padding: 3px 7px; border-radius: 6px; border: 1px solid #e2e8f0; background: #ffffff; font-size: 0.6rem; font-weight: 700; color: #059669;">
-                  <span style="width: 6px; height: 6px; border-radius: 50%; background: #10b981;"></span> Cloud Synced
-                </div>
-                <span style="font-size: 0.6rem; font-weight: 700; color: #047857; background: #ecfdf5; border: 1px solid #a7f3d0; padding: 3px 7px; border-radius: 6px;">Export CSV</span>
-                <span style="font-size: 0.6rem; font-weight: 800; color: #ffffff; background: #0f172a; padding: 3px 8px; border-radius: 6px;">+ Product</span>
-              </div>
-            </div>
-
-            <!-- Real 3 Sub-Navigation Tabs (Clickable!) -->
-            <div style="display: flex; gap: 14px; font-size: 0.66rem; font-weight: 700; border-top: 1px solid #f1f5f9; padding-top: 6px;" id="sinopPreviewTabs">
-              <div onclick="setSinopSlide(0)" class="sinop-tab-btn" style="padding-bottom: 6px; border-bottom: 2px solid #d97706; color: #0f172a; cursor: pointer; display: flex; align-items: center; gap: 4px;">
-                <span>&#9889; POS / Products</span>
-                <span style="background: #e2e8f0; color: #475569; padding: 0 5px; border-radius: 99px; font-size: 0.58rem;">7</span>
-              </div>
-              <div onclick="setSinopSlide(1)" class="sinop-tab-btn" style="padding-bottom: 6px; border-bottom: 2px solid transparent; color: #64748b; cursor: pointer; display: flex; align-items: center; gap: 4px;">
-                <span>&#128220; Checkout &amp; Invoices</span>
-                <span style="background: #d97706; color: #ffffff; padding: 0 5px; border-radius: 99px; font-size: 0.58rem;">3</span>
-              </div>
-              <div onclick="setSinopSlide(2)" class="sinop-tab-btn" style="padding-bottom: 6px; border-bottom: 2px solid transparent; color: #64748b; cursor: pointer; display: flex; align-items: center; gap: 4px;">
-                <span>&#127970; Suppliers &amp; DR</span>
-                <span style="background: #e2e8f0; color: #475569; padding: 0 5px; border-radius: 99px; font-size: 0.58rem;">6</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Main App Viewport Body -->
-          <div style="padding: 12px 14px; min-height: 415px; position: relative;" id="sinopPreviewScreens">
-            
-            <!-- SLIDE 0: REAL POS CATALOG GRID VIEW -->
-            <div class="sinop-slide" data-sinop-slide="0" style="display: block;">
-              <!-- 4 Real KPI Cards -->
-              <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px;">
-                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 6px 8px;">
-                  <span style="font-size: 0.56rem; color: #64748b; display: block;">Total SKUs</span>
-                  <span style="font-size: 0.85rem; font-weight: 800; color: #0f172a;">7 <small style="font-size:0.55rem;color:#64748b;font-weight:600;">SKUs</small></span>
-                </div>
-                <div style="background: #fff1f2; border: 1.5px solid #fda4af; border-radius: 10px; padding: 6px 8px;">
-                  <span style="font-size: 0.56rem; color: #e11d48; font-weight: 800; display: block;">Low Stock Alert</span>
-                  <span style="font-size: 0.85rem; font-weight: 900; color: #e11d48;">2 <small style="font-size:0.52rem;background:#ffe4e6;color:#be123c;padding:1px 4px;border-radius:4px;border:1px solid #fca5a5;">Filter</small></span>
-                </div>
-                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 6px 8px;">
-                  <span style="font-size: 0.56rem; color: #64748b; display: block;">Today's Net Sales</span>
-                  <span style="font-size: 0.82rem; font-weight: 800; color: #059669;">&#8369;18,450</span>
-                </div>
-                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 6px 8px;">
-                  <span style="font-size: 0.56rem; color: #64748b; display: block;">Today's Net Profit</span>
-                  <span style="font-size: 0.82rem; font-weight: 800; color: #047857;">&#8369;4,120</span>
-                </div>
-              </div>
-
-              <!-- View Switcher + Search + Category Pills -->
-              <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 7px;">
-                <div style="display: inline-flex; background: #ffffff; border: 1px solid #e2e8f0; padding: 2px; border-radius: 8px; font-size: 0.58rem; font-weight: 700;">
-                  <span style="padding: 3px 7px; color: #64748b;">&#128203; Cashier List</span>
-                  <span style="padding: 3px 7px; background: #d97706; color: #ffffff; border-radius: 6px;">&#128444; Catalog Grid</span>
-                </div>
-                <div style="flex: 1; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 4px 8px; font-size: 0.6rem; color: #94a3b8;">
-                  &#128269; Search hardware item (elbow, tape, nail, cement)...
-                </div>
-              </div>
-
-              <div style="display: flex; gap: 5px; margin-bottom: 9px; overflow: hidden;">
-                <span style="font-size: 0.58rem; font-weight: 800; background: #d97706; color: #ffffff; padding: 2px 8px; border-radius: 99px;">&#128230; All</span>
-                <span style="font-size: 0.58rem; font-weight: 700; background: #ffffff; color: #475569; border: 1px solid #e2e8f0; padding: 2px 8px; border-radius: 99px;">&#128688; Plumbing</span>
-                <span style="font-size: 0.58rem; font-weight: 700; background: #ffffff; color: #475569; border: 1px solid #e2e8f0; padding: 2px 8px; border-radius: 99px;">&#9889; Electrical</span>
-                <span style="font-size: 0.58rem; font-weight: 700; background: #ffffff; color: #475569; border: 1px solid #e2e8f0; padding: 2px 8px; border-radius: 99px;">&#129521; Masonry &amp; Cement</span>
-              </div>
-
-              <!-- Real 2-Column Product Catalog Grid with Actual Photos -->
-              <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-                <!-- Card 1: PVC Elbow -->
-                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;">
-                  <div style="height: 88px; background: #ffffff; border-bottom: 1px solid #e2e8f0; position: relative; display: flex; align-items: center; justify-content: center; padding: 6px;">
-                    <img src="images/pvc_elbow.jpg" alt="PVC Elbow" style="max-height: 76px; max-width: 100%; object-fit: contain; border-radius: 0; border: none; box-shadow: none;" />
-                    <span style="position: absolute; top: 5px; left: 5px; background: #059669; color: #ffffff; font-size: 0.52rem; font-weight: 800; padding: 1px 5px; border-radius: 4px;">IN STOCK</span>
-                    <span style="position: absolute; top: 5px; right: 5px; background: #d97706; color: #ffffff; font-size: 0.52rem; font-weight: 800; padding: 1px 6px; border-radius: 99px;">Tray: 2</span>
-                  </div>
-                  <div style="padding: 8px 9px;">
-                    <div style="font-size: 0.7rem; font-weight: 800; color: #0f172a; line-height: 1.2;">PVC Elbow 1/2" Blue (Neltex)</div>
-                    <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 4px;">
-                      <div>
-                        <span style="font-size: 0.5rem; color: #64748b; text-transform: uppercase; font-weight: 700; display: block;">Retail Price</span>
-                        <span style="font-size: 0.92rem; font-weight: 900; color: #d97706;">&#8369;10.00</span>
-                      </div>
-                      <div style="text-align: right;">
-                        <span style="font-size: 0.5rem; color: #64748b; text-transform: uppercase; font-weight: 700; display: block;">Available</span>
-                        <span style="font-size: 0.68rem; font-weight: 800; color: #0f172a;">33 <small style="font-weight:400;color:#64748b;">pcs</small></span>
-                      </div>
-                    </div>
-                    <div style="margin-top: 4px; background: #fffbeb; border: 1px solid #fde68a; color: #92400e; font-size: 0.54rem; font-weight: 700; padding: 3px 5px; border-radius: 6px;">
-                      &#9203; 3 pcs left at &#8369;10 (Next: &#8369;12.00)
-                    </div>
-                    <div style="display: flex; gap: 4px; margin-top: 6px;">
-                      <span style="padding: 4px 6px; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.6rem; background: #f8fafc;">&#128722;</span>
-                      <span style="flex: 1; text-align: center; background: #d97706; color: #ffffff; font-size: 0.62rem; font-weight: 800; padding: 4px 0; border-radius: 6px;">+ 1-Tap</span>
-                      <span style="padding: 4px 6px; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.6rem; background: #f8fafc;">&#128230;</span>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Card 2: Portland Cement -->
-                <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between;">
-                  <div style="height: 88px; background: #ffffff; border-bottom: 1px solid #e2e8f0; position: relative; display: flex; align-items: center; justify-content: center; padding: 6px;">
-                    <img src="images/cement.jpg" alt="Portland Cement" style="max-height: 76px; max-width: 100%; object-fit: contain; border-radius: 0; border: none; box-shadow: none;" />
-                    <span style="position: absolute; top: 5px; left: 5px; background: #059669; color: #ffffff; font-size: 0.52rem; font-weight: 800; padding: 1px 5px; border-radius: 4px;">IN STOCK</span>
-                    <span style="position: absolute; top: 5px; right: 5px; background: #e2e8f0; color: #334155; font-size: 0.5rem; font-weight: 800; padding: 1px 5px; border-radius: 4px;">&#128274; FIXED PRICE</span>
-                  </div>
-                  <div style="padding: 8px 9px;">
-                    <div style="font-size: 0.7rem; font-weight: 800; color: #0f172a; line-height: 1.2;">Portland Cement (40kg Bag)</div>
-                    <div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 4px;">
-                      <div>
-                        <span style="font-size: 0.5rem; color: #64748b; text-transform: uppercase; font-weight: 700; display: block;">Retail Price</span>
-                        <span style="font-size: 0.92rem; font-weight: 900; color: #d97706;">&#8369;245.00</span>
-                      </div>
-                      <div style="text-align: right;">
-                        <span style="font-size: 0.5rem; color: #64748b; text-transform: uppercase; font-weight: 700; display: block;">Available</span>
-                        <span style="font-size: 0.68rem; font-weight: 800; color: #0f172a;">24 <small style="font-weight:400;color:#64748b;">bags</small></span>
-                      </div>
-                    </div>
-                    <div style="margin-top: 4px; background: #f1f5f9; border: 1px solid #e2e8f0; color: #475569; font-size: 0.54rem; font-weight: 700; padding: 3px 5px; border-radius: 6px;">
-                      &#128274; Non-discountable commodity lock
-                    </div>
-                    <div style="display: flex; gap: 4px; margin-top: 6px;">
-                      <span style="padding: 4px 6px; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.6rem; background: #f8fafc;">&#128722;</span>
-                      <span style="flex: 1; text-align: center; background: #d97706; color: #ffffff; font-size: 0.62rem; font-weight: 800; padding: 4px 0; border-radius: 6px;">+ 1-Tap</span>
-                      <span style="padding: 4px 6px; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 0.6rem; background: #f8fafc;">&#128230;</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- SLIDE 1: REAL REGISTER CHECKOUT & SUKLI CALCULATOR MODAL -->
-            <div class="sinop-slide" data-sinop-slide="1" style="display: none;">
-              <div style="background: #ffffff; border: 1px solid #cbd5e1; border-radius: 14px; padding: 11px; box-shadow: 0 10px 25px rgba(15,23,42,0.08);">
-                <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e2e8f0; padding-bottom: 7px; margin-bottom: 9px;">
-                  <div style="display: flex; align-items: center; gap: 6px;">
-                    <span style="background: #d97706; color: #fff; font-size: 0.6rem; font-weight: 800; padding: 2px 7px; border-radius: 6px; font-family: monospace;">INV-261127-014</span>
-                    <span style="font-size: 0.72rem; font-weight: 800; color: #0f172a;">Register Checkout</span>
-                  </div>
-                  <span style="font-size: 0.62rem; font-weight: 700; color: #334155; background: #f8fafc; border: 1px solid #cbd5e1; padding: 2px 8px; border-radius: 6px;">Customer: Kuya Boy Contractor</span>
-                </div>
-
-                <!-- Purchased Items with Per-Item Discount & Fixed Price Lock -->
-                <div style="display: flex; flex-direction: column; gap: 6px; margin-bottom: 9px;">
-                  <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 7px 9px; display: flex; justify-content: space-between; align-items: center;">
-                    <div style="display: flex; align-items: center; gap: 7px;">
-                      <img src="images/armak_tape.jpg" alt="Armak" style="width: 28px; height: 28px; object-fit: contain; border-radius: 6px; background: #fff; border: 1px solid #e2e8f0;" />
-                      <div>
-                        <div style="font-size: 0.68rem; font-weight: 800; color: #0f172a;">Electrical Tape (Armak Vinyl) &times; 2</div>
-                        <div style="font-size: 0.56rem; color: #d97706; font-weight: 700;">Suki Item Discount Applied: -&#8369;5.00</div>
-                      </div>
-                    </div>
-                    <div style="text-align: right;">
-                      <span style="font-size: 0.58rem; color: #94a3b8; text-decoration: line-through; display: block;">&#8369;70.00</span>
-                      <span style="font-size: 0.76rem; font-weight: 900; color: #0f172a;">&#8369;65.00</span>
-                    </div>
-                  </div>
-
-                  <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 7px 9px; display: flex; justify-content: space-between; align-items: center;">
-                    <div style="display: flex; align-items: center; gap: 7px;">
-                      <img src="images/cement.jpg" alt="Cement" style="width: 28px; height: 28px; object-fit: contain; border-radius: 6px; background: #fff; border: 1px solid #e2e8f0;" />
-                      <div>
-                        <div style="font-size: 0.68rem; font-weight: 800; color: #0f172a;">Portland Cement (40kg Bag) &times; 3</div>
-                        <span style="font-size: 0.52rem; font-weight: 800; background: #e2e8f0; color: #475569; padding: 1px 5px; border-radius: 4px;">&#128274; FIXED PRICE (Discount Disabled)</span>
-                      </div>
-                    </div>
-                    <div style="text-align: right;">
-                      <span style="font-size: 0.76rem; font-weight: 900; color: #0f172a;">&#8369;735.00</span>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Profit Guard & Sukli Calculator Grid -->
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-                  <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px;">
-                    <div style="display: flex; justify-content: space-between; font-size: 0.6rem; color: #64748b;">
-                      <span>Gross Subtotal:</span><span>&#8369;805.00</span>
-                    </div>
-                    <div style="display: flex; justify-content: space-between; font-size: 0.6rem; color: #d97706; font-weight: 700;">
-                      <span>Suki Discount:</span><span>-&#8369;5.00</span>
-                    </div>
-                    <div style="display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 900; color: #0f172a; border-top: 1px solid #e2e8f0; margin-top: 4px; padding-top: 4px;">
-                      <span>NET DUE:</span><span>&#8369;800.00</span>
-                    </div>
-                    <div style="margin-top: 5px; background: #ecfdf5; border: 1px solid #a7f3d0; color: #047857; font-size: 0.56rem; font-weight: 800; padding: 3px 6px; border-radius: 6px;">
-                      &#128737; Profit Guard: +&#8369;107.00 Net Profit (Safe)
-                    </div>
-                  </div>
-
-                  <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px; display: flex; flex-direction: column; justify-content: space-between;">
-                    <div>
-                      <span style="font-size: 0.55rem; color: #64748b; font-weight: 700; text-transform: uppercase;">Cash Received (Bayad)</span>
-                      <div style="font-size: 0.88rem; font-weight: 900; color: #0f172a; background: #fff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 2px 6px; margin-top: 2px;">&#8369; 1,000.00</div>
-                    </div>
-                    <div style="background: #ecfdf5; border: 1px solid #6ee7b7; border-radius: 8px; padding: 4px 7px; margin-top: 5px; display: flex; justify-content: space-between; align-items: baseline;">
-                      <span style="font-size: 0.58rem; font-weight: 800; color: #047857;">SUKLI (CHANGE):</span>
-                      <span style="font-size: 0.9rem; font-weight: 900; color: #059669;">&#8369;200.00</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div style="margin-top: 8px; background: #059669; color: #ffffff; font-size: 0.68rem; font-weight: 800; text-align: center; padding: 7px; border-radius: 9px;">
-                  &#10003; Complete Sale &amp; Record Official Invoice
-                </div>
-              </div>
-            </div>
-
-            <!-- SLIDE 2: REAL SUPPLIER PROFILES, REORDER PO & 7-FIELD DR LEDGER -->
-            <div class="sinop-slide" data-sinop-slide="2" style="display: none;">
-              <!-- Supplier Pills -->
-              <div style="display: flex; gap: 6px; margin-bottom: 8px; overflow: hidden;">
-                <div style="background: rgba(245,158,11,0.12); border: 1.5px solid #d97706; color: #b45309; padding: 4px 9px; border-radius: 10px; font-size: 0.6rem; font-weight: 800;">
-                  &#127970; Neltex Plumbing (2 items &bull; 1 low)
-                </div>
-                <div style="background: #ffffff; border: 1px solid #e2e8f0; color: #475569; padding: 4px 9px; border-radius: 10px; font-size: 0.6rem; font-weight: 600;">
-                  &#127970; Armak Electrical
-                </div>
-                <div style="background: #ffffff; border: 1px solid #e2e8f0; color: #475569; padding: 4px 9px; border-radius: 10px; font-size: 0.6rem; font-weight: 600;">
-                  &#127970; Holcim Cement
-                </div>
-              </div>
-
-              <!-- Selected Supplier Reorder Card -->
-              <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 9px 11px; margin-bottom: 8px;">
-                <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #f1f5f9; padding-bottom: 6px; margin-bottom: 7px;">
-                  <div>
-                    <div style="display: flex; align-items: center; gap: 5px;">
-                      <span style="font-size: 0.72rem; font-weight: 800; color: #0f172a;">Neltex San-Yang Plumbing Supplies</span>
-                      <span style="font-size: 0.54rem; font-weight: 800; background: #fffbeb; color: #b45309; border: 1px solid #fde68a; padding: 1px 6px; border-radius: 99px;">15 Days Terms</span>
-                    </div>
-                    <span style="font-size: 0.56rem; color: #64748b;">Contact: Dennis Tan (0917-882-1940) &bull; Valenzuela Depot</span>
-                  </div>
-                  <div style="display: flex; gap: 4px;">
-                    <span style="font-size: 0.56rem; font-weight: 700; background: #f8fafc; border: 1px solid #e2e8f0; padding: 3px 6px; border-radius: 6px;">&#9999;&#65039; Edit</span>
-                    <span style="font-size: 0.56rem; font-weight: 700; background: #fff1f2; border: 1px solid #fecdd3; color: #e11d48; padding: 3px 6px; border-radius: 6px;">&#128465; Delete</span>
-                    <span style="font-size: 0.56rem; font-weight: 800; background: #0f172a; color: #fff; padding: 3px 7px; border-radius: 6px;">&#128424; Print PO</span>
-                  </div>
-                </div>
-
-                <!-- Supplier Filtered Product Row -->
-                <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 9px; padding: 6px 8px; display: flex; justify-content: space-between; align-items: center;">
-                  <div style="display: flex; align-items: center; gap: 7px;">
-                    <img src="images/pvc_elbow.jpg" alt="PVC" style="width: 26px; height: 26px; object-fit: contain; border-radius: 5px; background: #fff; border: 1px solid #e2e8f0;" />
-                    <div>
-                      <div style="font-size: 0.66rem; font-weight: 800; color: #0f172a;">PVC Elbow 1/2" Blue (Neltex)</div>
-                      <div style="font-size: 0.55rem; color: #64748b;">Stock: 33 pcs &bull; Capital: &#8369;8.50 &bull; SRP: &#8369;12.00</div>
-                    </div>
-                  </div>
-                  <span style="background: #059669; color: #fff; font-size: 0.56rem; font-weight: 800; padding: 3px 8px; border-radius: 6px;">+ Restock Delivery</span>
-                </div>
-              </div>
-
-              <!-- 7-Field DR & Cheque Issued Ledger Table -->
-              <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 8px 10px;">
-                <div style="font-size: 0.62rem; font-weight: 800; color: #0f172a; text-transform: uppercase; margin-bottom: 5px;">Delivery Receipts (DR) &amp; Cheque Issued Log</div>
-                <table style="width: 100%; border-collapse: collapse; font-size: 0.56rem;">
-                  <thead>
-                    <tr style="border-bottom: 1px solid #e2e8f0; color: #64748b; text-align: left;">
-                      <th style="padding: 3px;">DR #</th>
-                      <th style="padding: 3px;">Supplier</th>
-                      <th style="padding: 3px;">Capital</th>
-                      <th style="padding: 3px;">SRP</th>
-                      <th style="padding: 3px;">Terms</th>
-                      <th style="padding: 3px;">Cheque #</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr style="border-bottom: 1px solid #f1f5f9;">
-                      <td style="padding: 4px 3px; font-weight: 800; color: #059669; font-family: monospace;">DR-77821</td>
-                      <td style="padding: 4px 3px; font-weight: 700;">Neltex Plumbing</td>
-                      <td style="padding: 4px 3px;">&#8369;8.50</td>
-                      <td style="padding: 4px 3px; font-weight: 800;">&#8369;12.00</td>
-                      <td style="padding: 4px 3px;"><span style="background:#fffbeb;color:#b45309;padding:1px 4px;border-radius:4px;font-weight:700;">15 Days</span></td>
-                      <td style="padding: 4px 3px; font-weight: 800; color: #2563eb; font-family: monospace;">CHK-884120</td>
-                    </tr>
-                    <tr>
-                      <td style="padding: 4px 3px; font-weight: 800; color: #059669; font-family: monospace;">DR-44910</td>
-                      <td style="padding: 4px 3px; font-weight: 700;">Holcim Cement</td>
-                      <td style="padding: 4px 3px;">&#8369;215.00</td>
-                      <td style="padding: 4px 3px; font-weight: 800;">&#8369;245.00</td>
-                      <td style="padding: 4px 3px;"><span style="background:#fffbeb;color:#b45309;padding:1px 4px;border-radius:4px;font-weight:700;">30 Days</span></td>
-                      <td style="padding: 4px 3px; font-weight: 800; color: #2563eb; font-family: monospace;">CHK-902315</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Sticky Bottom Order Tray Bar (Just like the real app!) -->
-          <div style="background: #ffffff; border-top: 1px solid #e2e8f0; padding: 8px 14px; display: flex; align-items: center; justify-content: space-between;">
-            <div style="display: flex; align-items: center; gap: 8px;">
-              <div style="width: 28px; height: 28px; border-radius: 8px; background: rgba(245,158,11,0.12); border: 1px solid rgba(245,158,11,0.3); display: flex; align-items: center; justify-content: center; font-size: 0.78rem; position: relative;">
-                &#128722;
-                <span style="position: absolute; top: -4px; right: -4px; background: #0f172a; color: #fff; font-size: 0.52rem; font-weight: 800; width: 14px; height: 14px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">2</span>
-              </div>
-              <div>
-                <span style="font-size: 0.55rem; color: #64748b; display: block;">Active Order Tray</span>
-                <span style="font-size: 0.8rem; font-weight: 900; color: #0f172a;">&#8369;800.00</span>
-              </div>
-            </div>
-            <div onclick="setSinopSlide(1)" style="background: #059669; color: #ffffff; font-size: 0.64rem; font-weight: 800; padding: 6px 12px; border-radius: 8px; cursor: pointer;">
-              Checkout / Sukli &rarr;
-            </div>
-          </div>
-
+        <div class="v-cell">
+          <span>DTI Certificate No.</span>
+          <strong>8285425</strong>
         </div>
-
-        <!-- Interactive Slide Dots for Sinop POS -->
-        <div class="carousel-indicators" id="sinopIndicators" style="margin-top: 14px;">
-          <div class="carousel-dot active" onclick="setSinopSlide(0)" title="POS Catalog Grid"></div>
-          <div class="carousel-dot" onclick="setSinopSlide(1)" title="Checkout & Sukli Calculator"></div>
-          <div class="carousel-dot" onclick="setSinopSlide(2)" title="Supplier Profiles & DR Ledger"></div>
+        <div class="v-cell">
+          <span>Proprietor / Authorized Representative</span>
+          <strong>Vincent Jamito Arrogante</strong>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Software Showcase 3: SINAG (Solar Design Director) -->
-  <section class="sinag-showcase">
-    <div class="showcase-container">
-      <div class="showcase-text">
-        <div class="badge-pilot-status">
-          <span class="pulse-dot"></span>
-          <span>Active Engineering Pilot &bull; Invite-Only Access</span>
+        <div class="v-cell">
+          <span>Principal Business Address</span>
+          <strong>Purok 3, Brgy. Laniton, San Lorenzo Ruiz, Camarines Norte, 4610 (Region V)</strong>
         </div>
-        <div class="tag amber-solar-tag" style="margin-left: 8px;">SOLAR ENGINEERING & SIZING DIRECTOR</div>
-        <h2>Sinag: Solar Design Director</h2>
-        <p style="color: #f59e0b; font-weight: 700; font-size: 1.15rem; margin-top: -0.5rem; margin-bottom: 1.25rem;">
-          Eliminate Solar Sizing Guesswork. Protect Your Investment from Electrical Hazards & Permit Rejections.
-        </p>
-        
-        <div class="value-highlight-box">
-          <p>Many solar contractors and property owners across the Philippines face <strong>rejected Net-Metering applications</strong>, <strong>overheating electrical busbars</strong>, and <strong>underperforming battery storage</strong> caused by rough manual estimates. Sinag is the standard-first design director that guarantees your solar installation is electrically safe, financially optimized, and 100% compliant with statutory codes before installing a single panel.</p>
+        <div class="v-cell">
+          <span>Official Contact Channels</span>
+          <strong>mr.arvin03@gmail.com &nbsp;&middot;&nbsp; +63 976 298 0491</strong>
         </div>
-
-        <ul class="feature-list">
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Statutory Electrical Standards as the Core Engine</strong>: Complete statutory codes serve as the built-in brain of the app, automatically enforcing continuous duty sizing, thermal deratings, arc-fault mitigation, and busbar safety behind every calculation without manual handbook lookups.</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Automated Utility Interconnection Gatekeeper</strong>: Proactively prevents distribution utility permit disqualifications by validating grid injection limits, anti-islanding trip safeguards, and transformer feeder capacities in real time.</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Structural Integrity & Fire Safety Safeguards</strong>: Automatically factors roof perimeter access corridors and typhoon-rated wind load thresholds into every layout, ensuring long-term physical resilience and emergency responder safety.</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Real-Time Dynamic Tuning Architecture</strong>: Any change to the electric bill, appliance consumption schedule, or target budget dynamically synchronizes across all electrical schematics, compliance gatekeepers, and cost schedules simultaneously.</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Instant 1-Tap Proposals & CAD Schematics</strong>: Generates an itemized Bill of Materials (BOM), verified financial return metrics, and interactive Single-Line Diagrams (SLD) with 1-Tap Sync to Standards for fast, client-ready proposals.</div>
-          </li>
-        </ul>
-
-        <div class="banaag-cta-group">
-          <a href="mailto:mr.arvin03@gmail.com?subject=Request%20Pilot%20Access%3A%20Sinag%20Solar%20Design%20Director&body=Hi%20Engr.%20Arvin%2C%0A%0AWe%20are%20interested%20in%20trying%20Sinag%3A%20Solar%20Design%20Director%20for%20our%20solar%20projects.%0A%0ACompany%2FContractor%20Name%3A%0ALocation%3A%0AEstimated%20Projects%20per%20Month%3A" class="btn-cta-pilot">
-            <span>🚀</span> Request Early Pilot Access / Demo
-          </a>
-          <a href="#verification" class="btn-specs-banaag">About ASV Solutions</a>
-        </div>
-      </div>
-
-      <div class="showcase-img sinag-frame">
-        <img src="sinag_screen.png" alt="Sinag: Solar Design Director - Mobile Showcase">
-      </div>
-    </div>
-  </section>
-
-  <!-- Software Showcase 4: BANAAG (Electrical Project Director) -->
-  <section id="banaag" class="banaag-showcase">
-    <div class="showcase-container reverse-row">
-      <div class="showcase-text">
-        <div class="tag">FLAGSHIP MOBILE APPLICATION</div>
-        <h2>BANAAG: Electrical Project Director</h2>
-        <p>A high-performance offline engineering suite engineered for Filipino Registered Master Electricians (RME), Professional Electrical Engineers (PEE/REE), and Master Contractors. Multi-standard compliant: 100% Verbatim Philippine Electrical Code (PEC 2017), IESNA 10th Edition Illuminance & Lighting Photometrics, IEEE/NFPA Standards, and Utility Distribution Interconnection guidelines (Meralco, CANORECO).</p>
-        
-        <ul class="feature-list">
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Philippine Electrical Code (PEC 2017)</strong>: Verbatim Wire Ampacity, Raceway Sizing, Continuous Solar PV (Sec. 6.90) & EV Charger (Sec. 6.25) Derating</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>IESNA 10th Edition Lighting Design</strong>: Zonal Cavity Method (Eq. 10.31 / 10.32), RCR Room Cavity Ratio, Lux Thresholds & Uniform Illuminance Grid Engine</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>IEEE & ASTM Insulation Quality Standards</strong>: 7-Stage Pre-Cover Gate, Phase-to-Phase / Phase-to-Ground Megger Insulation Resistance Telemetry</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>On-Device Blueprint Intake & Scale Calibration</strong>: ML Kit CAD/PDF Room Extraction, Wall Thickness Sizing & Touch-Driven Dimensioning</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Automated SLD & Engineering Schedules</strong>: 1-Tap Single-Line Diagram, Schedule of Loads, Panelboard Balance & Voltage Drop Check</div>
-          </li>
-          <li>
-            <span class="feature-icon">&#10003;</span>
-            <div><strong>Bill of Materials & AutoCAD Export</strong>: Dynamic itemized pricing, labor cost breakdowns, and exportable high-precision DXF CAD blueprints</div>
-          </li>
-        </ul>
-
-        <div class="banaag-cta-group">
-          <a href="https://github.com/asvs-varr/asv-solutions/releases/latest/download/app-release.apk" class="btn-download-banaag">
-            <span>📥</span> Download Latest BANAAG APK
-          </a>
-          <a href="#verification" class="btn-specs-banaag">Explore Technical Specs</a>
-        </div>
-      </div>
-
-      <div class="showcase-img">
-        <img src="banaag_screen.png" alt="BANAAG Mobile App - Obsidian Theme">
-      </div>
-    </div>
-  </section>
-
-  <!-- Software Showcase 5: PLUS FOCUS (Lock In the Zone) -->
-  <section class="plusfocus-showcase">
-    <div class="showcase-container">
-      <div class="showcase-text">
-        <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 0.8rem;">
-          <div class="tag cyan-tag">PRODUCTIVITY & ROUTINE ENGINE</div>
-          <div class="tag" style="background: rgba(16, 185, 129, 0.15); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.4); display: inline-flex; align-items: center; gap: 6px;">
-            <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #10b981; box-shadow: 0 0 10px #10b981;"></span>
-            LIVE ON GOOGLE PLAY
-          </div>
-        </div>
-        <h2>+ focus: Lock In the Zone</h2>
-        <p>A precision-engineered, time-bound agenda manager designed for zero-distraction deep work, Pomodoro task execution, and automated transition buffering. Built to eliminate cognitive friction with military-grade offline native alarm clocks and full-screen transition modals.</p>
-        
-        <ul class="feature-list">
-          <li>
-            <span class="feature-icon cyan-icon">&#10003;</span>
-            <div><strong>Autonomous Native Clock Alarms</strong>: High-priority full-screen wake alarms that trigger reliably even during Deep Sleep and aggressive OEM battery optimizations.</div>
-          </li>
-          <li>
-            <span class="feature-icon cyan-icon">&#10003;</span>
-            <div><strong>Passing the Baton (Transition Buffers)</strong>: Dedicated countdown modals that smoothly guide mindsets between adjacent deep-work blocks and habit routines.</div>
-          </li>
-          <li>
-            <span class="feature-icon cyan-icon">&#10003;</span>
-            <div><strong>Integrated Focus & Pomodoro Engine</strong>: Customizable intervals with subtask checklists, dynamic time-gap rescheduling, and instant session commitments.</div>
-          </li>
-          <li>
-            <span class="feature-icon cyan-icon">&#10003;</span>
-            <div><strong>Multi-Tier Agenda & Habit Tracking</strong>: Day and continuous timeline views, automated recurring habits, and granular project area categorizations.</div>
-          </li>
-          <li>
-            <span class="feature-icon cyan-icon">&#10003;</span>
-            <div><strong>100% Local-First & Zero Bloat</strong>: Fully functional offline with persistent encrypted storage, zero telemetry tracking, and minimal battery overhead.</div>
-          </li>
-        </ul>
-
-        <div class="banaag-cta-group">
-          <a href="https://play.google.com/store/apps/details?id=com.varr.plusfocus" target="_blank" rel="noopener noreferrer" class="btn-download-plusfocus">
-            <svg style="width:20px;height:20px;fill:currentColor;" viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a1.5 1.5 0 0 1-.219-.78V2.594c0-.287.08-.553.218-.78zm1.096-.867a1.64 1.64 0 0 1 .843-.247c.433 0 .844.152 1.173.427l10.024 5.8-3.953 3.952L4.705.947zm0 22.106l8.089-8.087 3.953 3.952-10.024 5.8a1.986 1.986 0 0 1-1.173.427 1.64 1.64 0 0 1-.845-.247zM17.47 14.12l3.432-1.987c.803-.464.803-1.802 0-2.266L17.47 7.88 14.848 10.5 17.47 14.12z"/></svg>
-            <span>Get on Google Play</span>
-          </a>
-          <a href="plusfocus.apk" class="btn-specs-banaag" download>
-            <span>📥</span> Direct APK
-          </a>
-          <a href="#verification" class="btn-specs-banaag">Privacy & Specs</a>
-        </div>
-      </div>
-
-      <div class="showcase-img plusfocus-frame">
-        <img src="plusfocus_screen.png" alt="+ focus Mobile App - Dark Obsidian Theme">
-      </div>
-    </div>
-  </section>
-
-  <!-- Software Showcase 6: cash · flow · save (Personal & Business Ledger) -->
-  <section class="cashflow-showcase">
-    <div class="showcase-container reverse-row">
-      <div class="showcase-text">
-        <div class="tag emerald-tag">ULTRA-FAST PERSONAL & BUSINESS LEDGER</div>
-        <h2>cash &middot; flow &middot; save</h2>
-        <p>A zero-friction, lightning-fast cash ledger and due manager designed for micro-entrepreneurs, contractors, and individuals who want instant expense recording without unnecessary complexity or accounting clutter.</p>
-        
-        <ul class="feature-list">
-          <li>
-            <span class="feature-icon emerald-icon">&#10003;</span>
-            <div><strong>Instant Numpad & Quick Entry</strong>: Large, tactile numeric pad with preset amount buttons to record expenses or income in under 3 seconds.</div>
-          </li>
-          <li>
-            <span class="feature-icon emerald-icon">&#10003;</span>
-            <div><strong>Multi-Account & Mode of Payment</strong>: Seamlessly track and switch between Cash, GCash, Maya, and Bank accounts with single-tap calibration.</div>
-          </li>
-          <li>
-            <span class="feature-icon emerald-icon">&#10003;</span>
-            <div><strong>Collapsible Sets & Due Scheduling</strong>: Group related payees or regular obligations (e.g., Laniton, Store, Monthly Bills) with automated due reminders.</div>
-          </li>
-          <li>
-            <span class="feature-icon emerald-icon">&#10003;</span>
-            <div><strong>100% Offline-First with Cloud Backup</strong>: Instant offline SQLite local caching with automated Google Firebase Firestore cloud synchronization.</div>
-          </li>
-          <li>
-            <span class="feature-icon emerald-icon">&#10003;</span>
-            <div><strong>Strict Privacy & Zero Analytics</strong>: Your financial transaction history belongs strictly to you with bank-grade local security.</div>
-          </li>
-        </ul>
-
-        <div class="banaag-cta-group">
-          <a href="cashflowsave.apk" class="btn-download-cashflow" download>
-            <span>📥</span> Download cash &middot; flow &middot; save APK
-          </a>
-          <a href="mailto:mr.arvin03@gmail.com?subject=Inquiry%3A%20cash%20flow%20save%20App" class="btn-specs-banaag">Request Demo / Inquire</a>
-        </div>
-      </div>
-
-            <div class="showcase-img cashflow-frame" style="flex-direction: column; align-items: center;">
-        <div class="phone-mockup-wrapper">
-          <div class="phone-notch">
-            <div class="notch-speaker"></div>
-            <div class="notch-camera"></div>
-          </div>
-          <div class="phone-screen-container" id="cashflowPhoneScreen">
-            
-            <!-- Slide 1: Quick Numpad Entry -->
-            <div class="carousel-slide active" data-slide="0">
-              <div class="slide-badge">⚡ Ultra-Fast Cash In/Out</div>
-              <div class="screen-header">
-                <div class="screen-title">Quick Entry</div>
-                <div class="screen-balance-pill">Wallet: ₱68,250</div>
-              </div>
-              <div class="amount-display">
-                <div class="amount-label">Ilalagay na Halaga</div>
-                <div class="amount-val">₱ 1,500.00</div>
-                <div style="font-size: 0.72rem; color: #34d399; font-weight: 600;">Expense &bull; Groceries & Supplies</div>
-              </div>
-              <div class="preset-chips">
-                <div class="chip">₱100</div>
-                <div class="chip">₱500</div>
-                <div class="chip active">₱1,500</div>
-                <div class="chip">₱2,000</div>
-              </div>
-              <div class="numpad-grid">
-                <div class="num-btn">1</div><div class="num-btn">2</div><div class="num-btn">3</div>
-                <div class="num-btn">4</div><div class="num-btn">5</div><div class="num-btn">6</div>
-                <div class="num-btn">7</div><div class="num-btn">8</div><div class="num-btn">9</div>
-                <div class="num-btn">.</div><div class="num-btn">0</div><div class="num-btn">&#9003;</div>
-              </div>
-              <div class="btn-save-instant">&#10004; I-Save Agad (2s)</div>
-            </div>
-
-            <!-- Slide 2: Due Schedules & Collapsible Sets -->
-            <div class="carousel-slide" data-slide="1">
-              <div class="slide-badge">📋 Due Checklist & Sets</div>
-              <div class="screen-header">
-                <div class="screen-title">Schedules & Dues</div>
-                <div class="screen-balance-pill">3 Upcoming</div>
-              </div>
-              <div class="schedule-set-card">
-                <div class="set-header">
-                  <span>📁 Sari-Sari Store & Utilities</span>
-                  <span style="font-size: 0.68rem; color: #a7f3d0;">Collapse &#9652;</span>
-                </div>
-                <div class="due-item">
-                  <div>
-                    <div class="due-title">Electric Bill (CANORECO)</div>
-                    <div class="due-meta">Due: Nov 15 &bull; <span class="due-status-chip">3 Days Left</span></div>
-                  </div>
-                  <div class="due-amt">₱ 3,450.00</div>
-                </div>
-                <div class="due-item">
-                  <div>
-                    <div class="due-title">Water Utility (San Lorenzo)</div>
-                    <div class="due-meta">Due: Nov 18 &bull; Mode: Cash</div>
-                  </div>
-                  <div class="due-amt">₱ 620.00</div>
-                </div>
-              </div>
-              <div class="schedule-set-card">
-                <div class="set-header">
-                  <span>📁 Project Laniton Supplier</span>
-                  <span style="font-size: 0.68rem; color: #a7f3d0;">Collapse &#9652;</span>
-                </div>
-                <div class="due-item">
-                  <div>
-                    <div class="due-title">Hardware Materials Due</div>
-                    <div class="due-meta">Due: Nov 20 &bull; Mode: GCash</div>
-                  </div>
-                  <div class="due-amt">₱ 12,800.00</div>
-                </div>
-              </div>
-              <div style="margin-top: auto; font-size: 0.72rem; text-align: center; color: #6ee7b7; background: #0f1814; padding: 7px; border-radius: 10px; border: 1px solid #1a3325;">
-                🔔 Pop-up alert confirms exact mode of payment upon settling
-              </div>
-            </div>
-
-            <!-- Slide 3: Multi-Account Wallets -->
-            <div class="carousel-slide" data-slide="2">
-              <div class="slide-badge">💳 Multi-Account Calibration</div>
-              <div class="screen-header">
-                <div class="screen-title">Accounts Ledger</div>
-                <div class="screen-balance-pill">Total: ₱68,250</div>
-              </div>
-              <div class="account-card-grid">
-                <div class="acc-tile primary">
-                  <div class="acc-type">💵 Cash on Hand</div>
-                  <div class="acc-bal">₱ 14,250</div>
-                  <div class="acc-tag">&#10004; Default Wallet</div>
-                </div>
-                <div class="acc-tile">
-                  <div class="acc-type">🔵 GCash Wallet</div>
-                  <div class="acc-bal">₱ 8,600</div>
-                  <div class="acc-tag">Connected</div>
-                </div>
-                <div class="acc-tile">
-                  <div class="acc-type">🟢 Maya Account</div>
-                  <div class="acc-bal">₱ 5,400</div>
-                  <div class="acc-tag">Connected</div>
-                </div>
-                <div class="acc-tile">
-                  <div class="acc-type">🏦 Bank Savings</div>
-                  <div class="acc-bal">₱ 40,000</div>
-                  <div class="acc-tag">Personal / BDO</div>
-                </div>
-              </div>
-              <div style="background: #0f1814; border: 1px solid #1a3325; border-radius: 14px; padding: 12px; margin-top: auto;">
-                <div style="font-size: 0.75rem; font-weight: 700; color: #f0fdf4; margin-bottom: 4px;">⚡ 1-Tap Account Switch</div>
-                <div style="font-size: 0.68rem; color: #6ee7b7; line-height: 1.4;">Bawat transaksyon, puwedeng i-divert sa tamang pitaka para laging balanse ang Cash at Digital wallets mo nang walang kalat.</div>
-              </div>
-            </div>
-
-            <!-- Slide 4: Filtered History & Balance Overview -->
-            <div class="carousel-slide" data-slide="3">
-              <div class="slide-badge">📊 Transparent Audit Ledger</div>
-              <div class="screen-header">
-                <div class="screen-title">Recent History</div>
-                <div class="screen-balance-pill">This Month</div>
-              </div>
-              <div class="history-list">
-                <div class="tx-row">
-                  <div class="tx-left">
-                    <div class="tx-icon in">&#8595;</div>
-                    <div>
-                      <div class="tx-desc">CCTV Labor Payment</div>
-                      <div class="tx-sub">Today &bull; GCash &bull; Income</div>
-                    </div>
-                  </div>
-                  <div class="tx-right">
-                    <div class="tx-val in">+₱ 4,500.00</div>
-                    <div class="tx-acc">Client P.</div>
-                  </div>
-                </div>
-                <div class="tx-row">
-                  <div class="tx-left">
-                    <div class="tx-icon out">&#8593;</div>
-                    <div>
-                      <div class="tx-desc">Gasoline & Transit</div>
-                      <div class="tx-sub">Today &bull; Cash &bull; Expense</div>
-                    </div>
-                  </div>
-                  <div class="tx-right">
-                    <div class="tx-val out">-₱ 350.00</div>
-                    <div class="tx-acc">Laniton Trip</div>
-                  </div>
-                </div>
-                <div class="tx-row">
-                  <div class="tx-left">
-                    <div class="tx-icon in">&#8595;</div>
-                    <div>
-                      <div class="tx-desc">Store Retail Sales</div>
-                      <div class="tx-sub">Yesterday &bull; Cash</div>
-                    </div>
-                  </div>
-                  <div class="tx-right">
-                    <div class="tx-val in">+₱ 2,150.00</div>
-                    <div class="tx-acc">Daily POS</div>
-                  </div>
-                </div>
-                <div class="tx-row">
-                  <div class="tx-left">
-                    <div class="tx-icon out">&#8593;</div>
-                    <div>
-                      <div class="tx-desc">Office Coffee & Supplies</div>
-                      <div class="tx-sub">Nov 04 &bull; Maya</div>
-                    </div>
-                  </div>
-                  <div class="tx-right">
-                    <div class="tx-val out">-₱ 280.00</div>
-                    <div class="tx-acc">Snacks</div>
-                  </div>
-                </div>
-              </div>
-              <div style="margin-top: auto; display: flex; justify-content: space-between; align-items: center; background: #0c1611; border: 1px solid #142a1d; padding: 8px 12px; border-radius: 12px; font-size: 0.72rem;">
-                <span style="color: #6ee7b7;">Net Flow: <strong style="color:#34d399;">+₱ 6,020.00</strong></span>
-                <span style="color: #a7f3d0; font-weight: 700;">Export CSV &bull; PDF</span>
-              </div>
-            </div>
-
-          </div>
-        </div>
-        
-        <!-- Interactive Indicators -->
-        <div class="carousel-indicators" id="cashflowIndicators">
-          <div class="carousel-dot active" onclick="setCashflowSlide(0)"></div>
-          <div class="carousel-dot" onclick="setCashflowSlide(1)"></div>
-          <div class="carousel-dot" onclick="setCashflowSlide(2)"></div>
-          <div class="carousel-dot" onclick="setCashflowSlide(3)"></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Business Legal & Verification for D-U-N-S / Google Play -->
-  <section id="verification" class="verification-section">
-    <h3>Registered Business Entity Details</h3>
-    <p style="color: var(--text-muted); font-size: 0.95rem;">Official information registered with the Republic of the Philippines Department of Trade and Industry (DTI).</p>
-    
-    <div class="verification-details">
-      <div class="v-item">
-        <span>Registered Business Name</span>
-        <strong>A.E. CCTV AND COMPUTER INSTALLATION SERVICES</strong>
-      </div>
-      <div class="v-item">
-        <span>Public Trademark / Trade Name</span>
-        <strong>ASV Solutions / ASV Solutions</strong>
-      </div>
-      <div class="v-item">
-        <span>DTI Certificate No.</span>
-        <strong>8285425</strong>
-      </div>
-      <div class="v-item">
-        <span>Proprietor / Representative</span>
-        <strong>Vincent Jamito Arrogante</strong>
-      </div>
-      <div class="v-item">
-        <span>Principal Location</span>
-        <strong>Laniton, San Lorenzo Ruiz, Camarines Norte, Region V</strong>
-      </div>
-      <div class="v-item">
-        <span>Official Contact Email</span>
-        <strong>mr.arvin03@gmail.com</strong>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer>
-    <p>&copy; 2026 A.E. CCTV AND COMPUTER INSTALLATION SERVICES (ASV Solutions). All rights reserved.</p>
-    <p style="margin-top: 0.5rem; font-size: 0.8rem;">DTI Business Name No. 8285425 | Philippines</p>
-    <p style="margin-top: 0.5rem; font-size: 0.8rem;"><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>&copy; 2026 A.E. CCTV AND COMPUTER INSTALLATION SERVICES (ASV Solutions).</strong>
+        <span>DTI Business Name No. 8285425 &middot; San Lorenzo Ruiz, Camarines Norte, Philippines.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#deployments">Field Gallery</a>
+        <a href="#software">Software</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="#" onclick="openQuoteModal('General Inquiry'); return false;">Contact</a>
+      </div>
+    </div>
   </footer>
 
+  <!-- Smart Quick-Quote Modal -->
+  <div class="modal-backdrop" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle"
+    onclick="handleBackdropClick(event)">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div>
+          <h3 id="quoteModalTitle">Request a Project Quotation</h3>
+          <p>A.E. CCTV &amp; Computer Installation Services (ASV Solutions)</p>
+        </div>
+        <button type="button" class="modal-close" aria-label="Close modal" onclick="closeQuoteModal()">&times;</button>
+      </div>
+
+      <div class="field">
+        <label for="qService">Service or Software Product</label>
+        <select id="qService">
+          <option value="CCTV & Security Surveillance">CCTV &amp; Security Surveillance</option>
+          <option value="Structured Network, Fiber & Managed Wi-Fi">Structured Network, Fiber &amp; Managed Wi-Fi
+          </option>
+          <option value="IT Systems, Backup Power & POS">IT Systems, Backup Power &amp; POS</option>
+          <option value="Video Editing, Logo & Graphic Design">Video Editing, Logo &amp; Graphic Design</option>
+          <option value="CAD Drafting & Technical Layouts">CAD Drafting &amp; Technical Layouts</option>
+          <option value="Site Inspection & Project Quotation">On-Site Inspection &amp; Multi-System Quotation</option>
+          <option value="Sinop POS Store Deployment">Sinop: Hardware &amp; Retail POS</option>
+          <option value="Optical Watcher ISP Telemetry">Optical Watcher: Fiber NOC &amp; Dispatch</option>
+          <option value="Sinag: Solar Design Director Pilot Access">Sinag: Solar Design Director Pilot</option>
+          <option value="General Engineering Inquiry">General Engineering Inquiry</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="qName">Your Name or Organization</label>
+        <input type="text" id="qName" placeholder="e.g. Juan Dela Cruz / ABC Hardware">
+      </div>
+
+      <div class="field">
+        <label for="qLocation">Municipality / Site Location</label>
+        <input type="text" id="qLocation" placeholder="e.g. Daet, Camarines Norte">
+      </div>
+
+      <div class="field">
+        <label for="qNotes">Brief Scope or Requirements</label>
+        <textarea id="qNotes"
+          placeholder="Tell us roughly what you need installed or configured (e.g. 4 outdoor cameras, multi-building Wi-Fi, dual-ISP failover)..."></textarea>
+      </div>
+
+      <div class="send-channels">
+        <button type="button" class="btn-primary btn-full" onclick="sendViaMessenger()">Copy Details &amp; Message on
+          Facebook</button>
+        <button type="button" class="btn-outline" onclick="sendViaSMS()">Send via SMS</button>
+        <button type="button" class="btn-outline" onclick="sendViaEmail()">Send via Email</button>
+      </div>
+
+      <div id="quoteToast" class="toast-feedback"></div>
+      <div class="channel-note">Direct Line / Viber: <strong>0976 298 0491</strong> &nbsp;&middot;&nbsp;
+        <strong>mr.arvin03@gmail.com</strong>
+      </div>
+    </div>
+  </div>
 
   <script>
-    // Auto-Cycling Carousel for cash · flow · save
-    let currentCashflowSlide = 0;
-    const totalCashflowSlides = 4;
-    let cashflowAutoTimer = null;
+    const FB_PAGE_URL = "https://www.facebook.com/";
+    const DIRECT_PHONE = "+639762980491";
+    const DIRECT_EMAIL = "mr.arvin03@gmail.com";
 
-    function showCashflowSlide(index) {
-      const slides = document.querySelectorAll('#cashflowPhoneScreen .carousel-slide');
-      const dots = document.querySelectorAll('#cashflowIndicators .carousel-dot');
-      if (!slides.length) return;
+    function openQuoteModal(preselectedService) {
+      const modal = document.getElementById('quoteModal');
+      const select = document.getElementById('qService');
+      const toast = document.getElementById('quoteToast');
+      toast.style.display = 'none';
 
-      slides.forEach((s, i) => {
-        if (i === index) {
-          s.classList.add('active');
-        } else {
-          s.classList.remove('active');
+      if (preselectedService) {
+        for (let i = 0; i < select.options.length; i++) {
+          if (select.options[i].value === preselectedService) {
+            select.selectedIndex = i;
+            break;
+          }
         }
-      });
-
-      dots.forEach((d, i) => {
-        if (i === index) {
-          d.classList.add('active');
-        } else {
-          d.classList.remove('active');
-        }
-      });
-      currentCashflowSlide = index;
+      }
+      modal.classList.add('open');
     }
 
-    function setCashflowSlide(index) {
-      showCashflowSlide(index);
-      resetCashflowTimer();
+    function closeQuoteModal() {
+      document.getElementById('quoteModal').classList.remove('open');
     }
 
-    function nextCashflowSlide() {
-      const nextIndex = (currentCashflowSlide + 1) % totalCashflowSlides;
-      showCashflowSlide(nextIndex);
+    function handleBackdropClick(e) {
+      if (e.target.id === 'quoteModal') closeQuoteModal();
     }
 
-    function resetCashflowTimer() {
-      if (cashflowAutoTimer) clearInterval(cashflowAutoTimer);
-      cashflowAutoTimer = setInterval(nextCashflowSlide, 3500);
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      resetCashflowTimer();
-      resetSinopTimer();
-      resetOptiwatchTimer();
+    document.addEve ntListener('keydown', function (e) {
+      if (e.key === 'Escape') closeQuoteModal();
     });
 
-    // Auto-Cycling Carousel for Optical Watcher
-    let currentOptiwatchSlide = 0;
-    const totalOptiwatchSlides = 3;
-    let optiwatchAutoTimer = null;
-
-    function showOptiwatchSlide(index) {
-      const slides = document.querySelectorAll('#optiwatchPhoneScreen .carousel-slide');
-      const dots = document.querySelectorAll('#optiwatchIndicators .carousel-dot');
-      if (!slides.length) return;
-
-      slides.forEach((s, i) => {
-        if (i === index) s.classList.add('active');
-        else s.classList.remove('active');
-      });
-      dots.forEach((d, i) => {
-        if (i === index) d.classList.add('active');
-        else d.classList.remove('active');
-      });
-      currentOptiwatchSlide = index;
+    function buildInquirySummary() {
+      const service = document.getElementById('qService').value;
+      const name = document.getElementById('qName').value.trim() || 'Prospective Client';
+      const loc = document.getElementById('qLocation').value.trim() || 'Not specified';
+      const notes = document.getElementById('qNotes').value.trim() || 'Requesting quotation / site assessment.';
+      return {
+        service,
+        subject: 'Inquiry: ' + service + ' (' + name + ')',
+        body:
+          'Hello ASV Solutions (A.E. CCTV & Computer Services),\n\n' +
+          'Service / Product: ' + service + '\n' +
+          'Name / Org: ' + name + '\n' +
+          'Location: ' + loc + '\n' +
+          'Project Notes: ' + notes + '\n'
+      };
     }
 
-    function setOptiwatchSlide(index) {
-      showOptiwatchSlide(index);
-      resetOptiwatchTimer();
+    function showToast(msg) {
+      const toast = document.getElementById('quoteToast');
+      toast.textContent = msg;
+      toast.style.display = 'block';
     }
 
-    function resetOptiwatchTimer() {
-      if (optiwatchAutoTimer) clearInterval(optiwatchAutoTimer);
-      optiwatchAutoTimer = setInterval(() => {
-        showOptiwatchSlide((currentOptiwatchSlide + 1) % totalOptiwatchSlides);
-      }, 3800);
+    function sendViaEmail() {
+      const info = buildInquirySummary();
+      window.location.href =
+        'mailto:' + DIRECT_EMAIL +
+        '?subject=' + encodeURIComponent(info.subject) +
+        '&body=' + encodeURIComponent(info.body);
     }
 
-    // Auto-Cycling & Clickable 3-Tab Preview for Sinop POS
-    let currentSinopSlide = 0;
-    const totalSinopSlides = 3;
-    let sinopAutoTimer = null;
-
-    function showSinopSlide(index) {
-      const slides = document.querySelectorAll('#sinopPreviewScreens .sinop-slide');
-      const tabs = document.querySelectorAll('#sinopPreviewTabs .sinop-tab-btn');
-      const dots = document.querySelectorAll('#sinopIndicators .carousel-dot');
-      if (!slides.length) return;
-
-      slides.forEach((s, i) => {
-        s.style.display = (i === index) ? 'block' : 'none';
-      });
-      tabs.forEach((t, i) => {
-        t.style.borderBottom = (i === index) ? '2px solid #d97706' : '2px solid transparent';
-        t.style.color = (i === index) ? '#0f172a' : '#64748b';
-      });
-      dots.forEach((d, i) => {
-        if (i === index) d.classList.add('active');
-        else d.classList.remove('active');
-      });
-      currentSinopSlide = index;
+    function sendViaSMS() {
+      const info = buildInquirySummary();
+      window.location.href = 'sms:' + DIRECT_PHONE + '?body=' + encodeURIComponent(info.body);
     }
 
-    function setSinopSlide(index) {
-      showSinopSlide(index);
-      resetSinopTimer();
-    }
-
-    function resetSinopTimer() {
-      if (sinopAutoTimer) clearInterval(sinopAutoTimer);
-      sinopAutoTimer = setInterval(() => {
-        showSinopSlide((currentSinopSlide + 1) % totalSinopSlides);
-      }, 4200);
+    async function sendViaMessenger() {
+      const info = buildInquirySummary();
+      try {
+        await navigator.clipboard.writeText(info.body);
+        showToast('Inquiry copied to clipboard — paste it directly into our Facebook Page chat.');
+      } catch (_) {
+        showToast('Opening Facebook — message us with your selected service and location.');
+      }
+      if (FB_PAGE_URL) {
+        setTimeout(function () {
+          window.open(FB_PAGE_URL, '_blank', 'noopener');
+          0);
+      }
     }
   </script>
-
 </body>
+
 </html>
